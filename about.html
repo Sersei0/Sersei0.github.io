@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="utf-8">
+        <title>Portfolio - Vicky Derambure | À propos</title>
+        <meta name="description" content="Découvrez mon profil, mes qualités et mes objectifs professionnels.">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="./assets/css/style.css">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    </head>
+    <body>
+        <!-- Barre supérieure affichée sur téléphone et tablette -->
+        <header class="mobile-topbar">
+            <span class="mobile-brand">Vicky Derambure</span>
+            <button class="menu-burger" id="burgerBtn" aria-label="Ouvrir le menu de navigation">
+                <i class="bi bi-list"></i>
+            </button>
+        </header>
+        <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+        <!-- SIDEBAR DE NAVIGATION -->
+        <aside id="sidebar">
+            <h2>Vicky <br>Derambure</h2>
+            <nav>
+                <ul class="menu">
+                    <li><a href="./accueil.html"><span><i class="bi bi-house"></i></span><span>Accueil</span></a></li>
+                    <li><a href="./about.html"  class="active"><span><i class="bi bi-person"></i></span><span>À propos</span></a></li>
+                    <li><a href="./competences.html"><span><i class="bi bi-terminal"></i></span><span>Compétences</span></a></li>
+                    <li><a href="./projets.html"><span><i class="bi bi-journals"></i></span><span>Projets</span></a></li>
+                    <li><a href="./experiences.html"><span><i class="bi bi-briefcase"></i></span><span>Expériences</span></a></li>
+                    <li><a href="./contact.html"><span><i class="bi bi-telephone"></i></span><span>Contact</span></a></li>
+                </ul>
+            </nav>
+
+            <section class="recherche">
+                <div class="status">
+                    <span><i class="bi bi-search"></i></span>
+                    <h4 class="alternance">DISPONIBLE POUR ALTERNANCE</h4>
+                </div>
+                <p class="date-alt">à partir de Septembre 2027</p>
+            </section>
+
+            <section>
+                <div class="contacts">
+                    <!--le rel noopener empêche le reverse tabnapping (redirection de mon portfolio vers une fausse page (phishing)) 
+                    fait nativement maintenant par les navigateurs récents
+                    le laisser = bonne pratique pour les anciens navigateurs-->
+                    <a href="https://www.linkedin.com/in/vicky-derambure-61621b263/" target="_blank" rel="noopener noreferrer" class="contact" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                    <a href="mailto:vicky.derambure62@gmail.com" class="contact" aria-label="Envoyer un email"><i class="bi bi-envelope"></i></a>
+                    <a href="./418/418.html" class="contact easter-link" title="Pause thé ?"><i class="bi bi-cup-hot"></i></a>
+                </div>
+            </section>
+        </aside>
+
+        <!-- CONTENU PRINCIPAL -->
+        <main>
+            <!-- Colonne gauche principale -->
+            <section class="colonne-gauche">
+
+                <!-- Présentation -->
+                <section class="panel">
+                    <h1 class="panelH1">QUI SUIS <span class="texte-degrade">- JE ?</span></h1>
+                    <h2 class="panelH2">
+                        Une développeuse passionnée par la technologie et la création de solutions utiles.
+                    </h2>
+                    <p class="accroche">
+                        Je m'appelle Vicky Derambure, étudiante en 2<sup>e</sup> année de BTS SIO option SLAM en alternance.
+                        Passionnée par le développement web et la création interactive, j'aime transformer des idées
+                        en projets concrets et découvrir chaque jour de nouvelles technologies.
+                    </p>
+
+                    <div class="groupe-boutons">
+                        <a href="./contact.html" class="boutonPrincipal">
+                            <span>Me contacter</span>
+                            <i class="bi bi-arrow-right"></i>
+                        </a>
+                        <!-- Astuce : dépose ton fichier PDF dans ./assets/CV_Vicky_Derambure.pdf pour activer le téléchargement direct -->
+                        <a href="./experiences.html" class="boutonSecondaire">
+                            <span>Voir mon parcours</span>
+                            <i class="bi bi-briefcase"></i>
+                        </a>
+                    </div>
+                </section>
+
+                <!-- Quelques chiffres -->
+                <section class="grille-3">
+                    <a href="./projets.html" class="carte-degrade carte-chiffre">
+                        <div class="icone-ronde"><i class="bi bi-code-slash"></i></div>
+                        <div>
+                            <h4>3+</h4>
+                            <p>projets réalisés</p>
+                        </div>
+                    </a>
+
+                    <a href="./experiences.html" class="carte-degrade carte-chiffre">
+                        <div class="icone-ronde"><i class="bi bi-mortarboard"></i></div>
+                        <div>
+                            <h4>2 ans</h4>
+                            <p>de formation IT</p>
+                        </div>
+                    </a>
+
+                    <a href="./competences.html" class="carte-degrade carte-chiffre">
+                        <div class="icone-ronde"><i class="bi bi-layers"></i></div>
+                        <div>
+                            <h4>8+</h4>
+                            <p>technologies maîtrisées</p>
+                        </div>
+                    </a>
+                </section>
+
+                <!-- Ce qui me caractérise + Ce que j'aime développer -->
+                <section class="grille-carac-dev">
+                    <div class="panel">
+                        <div class="section-header">
+                            <h3>Ce qui me caractérise</h3>
+                        </div>
+
+                        <div class="grille-2">
+                            <div class="sous-carte-indigo item-carac">
+                                <div class="icone-ronde"><i class="bi bi-lightbulb"></i></div>
+                                <div>
+                                    <h4>Curiosité</h4>
+                                    <p>Toujours envie d'apprendre et de découvrir</p>
+                                </div>
+                            </div>
+
+                            <div class="sous-carte-indigo item-carac">
+                                <div class="icone-ronde"><i class="bi bi-bullseye"></i></div>
+                                <div>
+                                    <h4>Rigueur</h4>
+                                    <p>Un code propre et des solutions fiables</p>
+                                </div>
+                            </div>
+
+                            <div class="sous-carte-indigo item-carac">
+                                <div class="icone-ronde"><i class="bi bi-rocket-takeoff"></i></div>
+                                <div>
+                                    <h4>Autonomie</h4>
+                                    <p>Relever les défis techniques au quotidien</p>
+                                </div>
+                            </div>
+
+                            <div class="sous-carte-indigo item-carac">
+                                <div class="icone-ronde"><i class="bi bi-people"></i></div>
+                                <div>
+                                    <h4>Esprit d'équipe</h4>
+                                    <p>Échanger, partager et progresser ensemble</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="panel">
+                        <div class="section-header">
+                            <h3>Ce que j'aime développer</h3>
+                        </div>
+
+                        <ul class="dev-liste">
+                            <li class="dev-item">
+                                <i class="bi bi-window-stack"></i>
+                                <div>
+                                    <span class="dev-texteTitre">Applications Web</span>
+                                    <span class="dev-texteDescription">utiles et intuitives</span>
+                                </div>
+                            </li>
+                            <li class="dev-item">
+                                <i class="bi bi-brush"></i>
+                                <div>
+                                    <span class="dev-texteTitre">Interfaces modernes</span>
+                                    <span class="dev-texteDescription">et agréables à parcourir</span>
+                                </div>
+                            </li>
+                            <li class="dev-item">
+                                <i class="bi bi-controller"></i>
+                                <div>
+                                    <span class="dev-texteTitre">Expériences interactives</span>
+                                    <span class="dev-texteDescription">applications, jeux vidéo...</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Objectifs pro + Centres d'intérêt -->
+                <section class="grille-2">
+                    <div class="panel" style="display: flex; flex-direction: column; justify-content: space-between;">
+                        <div>
+                            <h3>Mes objectifs professionnels</h3>
+                            <p style="font-size: 0.88rem; margin-bottom: 18px;">
+                                Continuer à monter en compétences après mon BTS SIO SLAM, devenir développeuse fullstack et participer à des projets à impact dans un environnement stimulant où je peux apprendre et construire des solutions qui ont du sens.
+                            </p>
+                        </div>
+                        <div>
+                            <a href="./projets.html" class="boutonPrincipal bouton-petit">
+                                <span>Découvrir mes projets</span>
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="panel">
+                        <h3>Mes centres d'intérêt</h3>
+                        <div class="grille-2">
+                            <div class="item-carac">
+                                <div class="icone-ronde"><i class="bi bi-laptop"></i></div>
+                                <div>
+                                    <h4>Développement</h4>
+                                    <p>Code &amp; innovation</p>
+                                </div>
+                            </div>
+
+                            <div class="item-carac">
+                                <div class="icone-ronde"><i class="bi bi-heart"></i></div>
+                                <div>
+                                    <h4>Animaux</h4>
+                                    <p>Passion du vivant</p>
+                                </div>
+                            </div>
+
+                            <div class="item-carac">
+                                <div class="icone-ronde"><i class="bi bi-trophy"></i></div>
+                                <div>
+                                    <h4>Sport</h4>
+                                    <p>Discipline &amp; persévérance</p>
+                                </div>
+                            </div>
+
+                            <div class="item-carac">
+                                <div class="icone-ronde"><i class="bi bi-controller"></i></div>
+                                <div>
+                                    <h4>Jeux vidéo</h4>
+                                    <p>Créativité &amp; stratégie</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </section>
+
+            <!-- Colonne droite : Profil & Citation -->
+            <section class="colonne-droite">
+                <div class="encadre-indigo">
+                    <h3>Mon profil</h3>
+                    <div class="contenu-profil">
+                        <div class="profilEtape">
+                            <i class="bi bi-mortarboard"></i>
+                            <div class="profilText">
+                                <p>BTS SIO option SLAM</p>
+                                <p class="profilTextBas">En alternance (2e année)</p>
+                            </div>
+                        </div>
+
+                        <div class="profilEtape">
+                            <i class="bi bi-briefcase"></i>
+                            <div class="profilText">
+                                <p>Apprentie Technicienne IT</p>
+                                <p class="profilTextBas">Keolis Hainaut Valenciennois (Transvilles)</p>
+                            </div>
+                        </div>
+
+                        <div class="profilEtape">
+                            <i class="bi bi-geo-alt"></i>
+                            <div class="profilText">
+                                <p>Lille, France</p>
+                            </div>
+                        </div>
+
+                        <div class="profilEtape">
+                            <i class="bi bi-car-front"></i>
+                            <div class="profilText">
+                                <p>Permis B, véhiculée</p>
+                            </div>
+                        </div>
+
+                        <div class="profilEtape">
+                            <i class="bi bi-calendar4-week"></i>
+                            <div class="profilText">
+                                <p>20 ans</p>
+                            </div>
+                        </div>
+
+                        <div class="profilEtape">
+                            <i class="bi bi-search"></i>
+                            <div class="profilText">
+                                <p>En recherche d'alternance</p>
+                                <p class="profilTextBas">pour Septembre 2027</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="encadre-indigo">
+                    <div class="citation">
+                        <i class="bi bi-quote"></i>
+                        <div class="citationText">
+                            <p>
+                                Any fool can write code that a computer can understand. Good programmers write code that humans can understand.
+                            </p>
+                            <p class="auteur">— Martin Fowler</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <script src="./assets/js/script.js"></script>
+    </body>
+</html>

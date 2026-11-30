@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="utf-8">
+        <title>Portfolio - Vicky Derambure | Compétences</title>
+        <meta name="description" content="Compétences techniques et humaines de Vicky Derambure, étudiante en BTS SIO SLAM.">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="./assets/css/style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    </head>
+    <body>
+        <!-- Barre supérieure affichée sur téléphone et tablette -->
+        <header class="mobile-topbar">
+            <span class="mobile-brand">Vicky Derambure</span>
+            <button class="menu-burger" id="burgerBtn" aria-label="Ouvrir le menu de navigation">
+                <i class="bi bi-list"></i>
+            </button>
+        </header>
+        <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+        <!-- SIDEBAR DE NAVIGATION -->
+        <aside id="sidebar">
+            <h2>Vicky <br>Derambure</h2>
+            <nav>
+                <ul class="menu">
+                    <li><a href="./accueil.html"><span><i class="bi bi-house"></i></span><span>Accueil</span></a></li>
+                    <li><a href="./about.html"><span><i class="bi bi-person"></i></span><span>À propos</span></a></li>
+                    <li><a href="./competences.html" class="active"><span><i class="bi bi-terminal"></i></span><span>Compétences</span></a></li>
+                    <li><a href="./projets.html"><span><i class="bi bi-journals"></i></span><span>Projets</span></a></li>
+                    <li><a href="./experiences.html"><span><i class="bi bi-briefcase"></i></span><span>Expériences</span></a></li>
+                    <li><a href="./contact.html"><span><i class="bi bi-telephone"></i></span><span>Contact</span></a></li>
+                </ul>
+            </nav>
+
+            <section class="recherche">
+                <div class="status">
+                    <span><i class="bi bi-search"></i></span>
+                    <h4 class="alternance">DISPONIBLE POUR ALTERNANCE</h4>
+                </div>
+                <p class="date-alt">à partir de Septembre 2027</p>
+            </section>
+
+            <section>
+                <div class="contacts">
+                    <a href="https://www.linkedin.com/in/vicky-derambure-61621b263/" target="_blank" rel="noopener noreferrer" class="contact" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                    <a href="mailto:vicky.derambure62@gmail.com" class="contact" aria-label="Envoyer un email"><i class="bi bi-envelope"></i></a>
+                    <a href="./418/418.html" class="contact easter-link" title="Pause thé ?"><i class="bi bi-cup-hot"></i></a>
+                </div>
+            </section>
+        </aside>
+
+        <!-- CONTENU PRINCIPAL -->
+        <main>
+            <section class="colonne-globale">
+                <!-- En-tête + légende -->
+                <section class="entete-page">
+                    <div>
+                        <h1>Mes <span class="texte-degrade">compétences</span></h1>
+                        <p>Les technologies, méthodologies et outils que j'utilise et approfondis au quotidien.</p>
+                    </div>
+                    <div class="legende-niveaux">
+                        <span class="badge badge-vert"><i class="bi bi-circle-fill"></i> Maîtrisé</span>
+                        <span class="badge badge-cyan"><i class="bi bi-circle-fill"></i> En pratique</span>
+                        <span class="pilule"><i class="bi bi-circle-fill" style="font-size: 0.55rem;"></i> En apprentissage</span>
+                    </div>
+                </section>
+
+                <!-- Compétences Techniques (Grille 3x2 équilibrée) -->
+                <section class="panel">
+                    <div class="section-header">
+                        <h3>Compétences Techniques</h3>
+                    </div>
+
+                    <div class="grille-3">
+                        <!-- Frontend -->
+                        <div class="carte-degrade carte-competence">
+                            <div class="entete-carte-comp">
+                                <div class="icone-ronde"><i class="bi bi-code-slash"></i></div>
+                                <div>
+                                    <h4>Frontend</h4>
+                                    <p>Interfaces &amp; intégration responsive</p>
+                                </div>
+                            </div>
+                            <div class="liste-barres">
+                                <div>
+                                    <div class="barre-info">
+                                        <span>HTML5 / CSS3</span>
+                                        <span>Avancé</span>
+                                    </div>
+                                    <div class="barre-fond">
+                                        <div class="barre-remplissage" style="width: 85%;"></div>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="barre-info">
+                                        <span>JavaScript</span>
+                                        <span>En pratique</span>
+                                    </div>
+                                    <div class="barre-fond">
+                                        <div class="barre-remplissage" style="width: 65%;"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Backend -->
+                        <div class="carte-degrade carte-competence">
+                            <div class="entete-carte-comp">
+                                <div class="icone-ronde"><i class="bi bi-hdd-network"></i></div>
+                                <div>
+                                    <h4>Backend</h4>
+                                    <p>Logique applicative &amp; MVC</p>
+                                </div>
+                            </div>
+                            <div class="liste-barres">
+                                <div>
+                                    <div class="barre-info">
+                                        <span>Python / Flask</span>
+                                        <span>En pratique</span>
+                                    </div>
+                                    <div class="barre-fond">
+                                        <div class="barre-remplissage" style="width: 75%;"></div>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="barre-info">
+                                        <span>PHP / Symfony</span>
+                                        <span>En apprentissage</span>
+                                    </div>
+                                    <div class="barre-fond">
+                                        <div class="barre-remplissage" style="width: 60%;"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Base de données -->
+                        <div class="carte-degrade carte-competence">
+                            <div class="entete-carte-comp">
+                                <div class="icone-ronde"><i class="bi bi-database"></i></div>
+                                <div>
+                                    <h4>Base de données</h4>
+                                    <p>Conception &amp; requêtes relationnelles</p>
+                                </div>
+                            </div>
+                            <ul class="liste-pilules">
+                                <li class="pilule">MySQL</li>
+                                <li class="pilule">SQL</li>
+                                <li class="pilule">MCD / MLD (Merise)</li>
+                            </ul>
+                        </div>
+
+                        <!-- Outils & Gestion -->
+                        <div class="carte-degrade carte-competence">
+                            <div class="entete-carte-comp">
+                                <div class="icone-ronde"><i class="bi bi-wrench-adjustable"></i></div>
+                                <div>
+                                    <h4>Outils &amp; Support</h4>
+                                    <p>Versionning, ticketing &amp; environnement</p>
+                                </div>
+                            </div>
+                            <ul class="liste-pilules">
+                                <li class="pilule">Git / GitLab</li>
+                                <li class="pilule">VS Code</li>
+                                <li class="pilule">GLPI</li>
+                                <li class="pilule">Scripting</li>
+                            </ul>
+                        </div>
+
+                        <!-- Cybersécurité -->
+                        <div class="carte-degrade carte-competence">
+                            <div class="entete-carte-comp">
+                                <div class="icone-ronde"><i class="bi bi-shield-lock"></i></div>
+                                <div>
+                                    <h4>Cybersécurité</h4>
+                                    <p>Analyse &amp; sécurisation d'applications</p>
+                                </div>
+                            </div>
+                            <ul class="liste-pilules">
+                                <li class="pilule">BurpSuite</li>
+                                <li class="pilule">Bonnes pratiques OWASP</li>
+                            </ul>
+                        </div>
+
+                        <!-- Virtualisation & 3D -->
+                        <div class="carte-degrade carte-competence">
+                            <div class="entete-carte-comp">
+                                <div class="icone-ronde"><i class="bi bi-boxes"></i></div>
+                                <div>
+                                    <h4>Virtualisation &amp; 3D</h4>
+                                    <p>Conteneurs, VMs &amp; création interactive</p>
+                                </div>
+                            </div>
+                            <ul class="liste-pilules">
+                                <li class="pilule">Docker</li>
+                                <li class="pilule">VMware Workstation Pro</li>
+                                <li class="pilule">Oracle VirtualBox</li>
+                                <li class="pilule">Unreal Engine 5</li>
+                                <li class="pilule">Blender</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Bas de page : Compétences Humaines + Exploration -->
+                <section class="grille-humaines-explo">
+                    <div class="panel">
+                        <div class="section-header">
+                            <h3>Compétences Humaines</h3>
+                        </div>
+
+                        <div class="grille-3">
+                            <div class="sous-carte-indigo item-carac">
+                                <div class="icone-ronde"><i class="bi bi-rocket-takeoff"></i></div>
+                                <div>
+                                    <h4>Autonomie</h4>
+                                    <p>Relever les défis et chercher des solutions</p>
+                                </div>
+                            </div>
+
+                            <div class="sous-carte-indigo item-carac">
+                                <div class="icone-ronde"><i class="bi bi-people"></i></div>
+                                <div>
+                                    <h4>Esprit d'équipe</h4>
+                                    <p>Partager, échanger et progresser ensemble</p>
+                                </div>
+                            </div>
+
+                            <div class="sous-carte-indigo item-carac">
+                                <div class="icone-ronde"><i class="bi bi-bullseye"></i></div>
+                                <div>
+                                    <h4>Rigueur</h4>
+                                    <p>Un code propre et des solutions fiables</p>
+                                </div>
+                            </div>
+
+                            <div class="sous-carte-indigo item-carac">
+                                <div class="icone-ronde"><i class="bi bi-lightbulb"></i></div>
+                                <div>
+                                    <h4>Curiosité</h4>
+                                    <p>Toujours envie d'apprendre et d'explorer</p>
+                                </div>
+                            </div>
+
+                            <div class="sous-carte-indigo item-carac">
+                                <div class="icone-ronde"><i class="bi bi-stars"></i></div>
+                                <div>
+                                    <h4>Force de proposition</h4>
+                                    <p>Apporter des idées neuves et adaptées</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="encadre-indigo" style="display: flex; flex-direction: column; justify-content: space-between;">
+                        <div>
+                            <h3 style="display: flex; align-items: center; gap: 8px;">
+                                <i class="bi bi-compass" style="color: #7b34f6;"></i>
+                                En cours d'exploration
+                            </h3>
+                            <p style="font-size: 0.85rem; margin-bottom: 14px;">
+                                Les sujets que j'approfondis dans le cadre de ma 2<sup>e</sup> année de BTS SIO SLAM pour évoluer vers le Fullstack :
+                            </p>
+                            <div class="liste-pilules">
+                                <span class="badge badge-cyan">API REST</span>
+                                <span class="badge badge-cyan">Architecture MVC</span>
+                                <span class="badge badge-cyan">Docker Compose</span>
+                                <span class="badge badge-cyan">Tests unitaires</span>
+                            </div>
+                        </div>
+                        <p style="font-size: 0.76rem; margin-top: 18px; margin-bottom: 0; opacity: 0.75;">
+                            Évolue au fil de mes projets d'école et d'alternance.
+                        </p>
+                    </div>
+                </section>
+            </section>
+        </main>
+
+        <script src="./assets/js/script.js"></script>
+    </body>
+</html>

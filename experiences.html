@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="utf-8">
+        <title>Portfolio - Vicky Derambure | Expériences &amp; Parcours</title>
+        <meta name="description" content="Expériences professionnelles et parcours de formation de Vicky Derambure.">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="./assets/css/style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    </head>
+    <body>
+        <!-- Barre supérieure affichée sur téléphone et tablette -->
+        <header class="mobile-topbar">
+            <span class="mobile-brand">Vicky Derambure</span>
+            <button class="menu-burger" id="burgerBtn" aria-label="Ouvrir le menu de navigation">
+                <i class="bi bi-list"></i>
+            </button>
+        </header>
+        <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+        <!-- SIDEBAR DE NAVIGATION -->
+        <aside id="sidebar">
+            <h2>Vicky <br>Derambure</h2>
+            <nav>
+                <ul class="menu">
+                    <li><a href="./accueil.html"><span><i class="bi bi-house"></i></span><span>Accueil</span></a></li>
+                    <li><a href="./about.html"><span><i class="bi bi-person"></i></span><span>À propos</span></a></li>
+                    <li><a href="./competences.html"><span><i class="bi bi-terminal"></i></span><span>Compétences</span></a></li>
+                    <li><a href="./projets.html"><span><i class="bi bi-journals"></i></span><span>Projets</span></a></li>
+                    <li><a href="./experiences.html" class="active"><span><i class="bi bi-briefcase"></i></span><span>Expériences</span></a></li>
+                    <li><a href="./contact.html"><span><i class="bi bi-telephone"></i></span><span>Contact</span></a></li>
+                </ul>
+            </nav>
+
+            <section class="recherche">
+                <div class="status">
+                    <span><i class="bi bi-search"></i></span>
+                    <h4 class="alternance">DISPONIBLE POUR ALTERNANCE</h4>
+                </div>
+                <p class="date-alt">à partir de Septembre 2027</p>
+            </section>
+
+            <section>
+                <div class="contacts">
+                    <a href="https://www.linkedin.com/in/vicky-derambure-61621b263/" target="_blank" rel="noopener noreferrer" class="contact" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                    <a href="mailto:vicky.derambure62@gmail.com" class="contact" aria-label="Envoyer un email"><i class="bi bi-envelope"></i></a>
+                    <a href="./418/418.html" class="contact easter-link" title="Pause thé ?"><i class="bi bi-cup-hot"></i></a>
+                </div>
+            </section>
+        </aside>
+
+        <!-- CONTENU PRINCIPAL -->
+        <main>
+            <!-- Colonne gauche : Expériences cliquables & Formations -->
+            <section class="colonne-gauche">
+
+                <section class="entete-page">
+                    <div>
+                        <h1>Mon <span class="texte-degrade">Parcours</span></h1>
+                        <p>Cliquez sur une expérience pour afficher les missions réalisées et les compétences acquises.</p>
+                    </div>
+
+                    <!-- Filtres gérés par script.js -->
+                    <div class="barre-filtres" role="group" aria-label="Filtrer les expériences">
+                        <button type="button" class="btn-filtre active" data-filter-exp="all">Toutes</button>
+                        <button type="button" class="btn-filtre" data-filter-exp="it">Informatique</button>
+                        <button type="button" class="btn-filtre" data-filter-exp="autre">Autres expériences</button>
+                    </div>
+                </section>
+
+                <!-- Section Expériences Professionnelles -->
+                <section class="panel">
+                    <div class="section-header">
+                        <h3><i class="bi bi-briefcase" style="color: #7b34f6; margin-right: 8px;"></i>Expériences Professionnelles</h3>
+                        <span class="indication-clic"><i class="bi bi-hand-index-thumb"></i> Cliquez sur une carte pour déplier</span>
+                    </div>
+
+                    <div class="timeline-detaillee">
+
+                        <!-- EXPÉRIENCE 1 : Alternance IT (Ouverte par défaut avec la classe "open") -->
+                        <article class="carte-degrade exp-carte open" data-exp-type="it" tabindex="0" role="button" aria-expanded="true">
+                            <div class="exp-point"></div>
+
+                            <div class="exp-entete">
+                                <div>
+                                    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 4px;">
+                                        <h4>Apprentie Technicienne Informatique</h4>
+                                        <span class="badge badge-vert">Août 2025 - Août 2027</span>
+                                        <span class="badge badge-cyan">Alternance IT</span>
+                                    </div>
+                                    <p class="exp-entreprise">Keolis Hainaut Valenciennois (Transvilles)</p>
+                                </div>
+                                <span class="exp-chevron" aria-hidden="true"><i class="bi bi-chevron-down"></i></span>
+                            </div>
+
+                            <!-- Détails affichés/masqués au clic -->
+                            <div class="exp-details">
+                                <p class="exp-sous-titre"><i class="bi bi-list-check"></i> Missions principales :</p>
+                                <ul class="liste-missions">
+                                    <li>Support informatique auprès des utilisateurs (diagnostic et résolution d'incidents N1/N2).</li>
+                                    <li>Gestion et suivi quotidien du ticketing via l'outil <strong>GLPI</strong>.</li>
+                                    <li>Conception de scripts pour automatiser des tâches d'administration récurrentes.</li>
+                                    <li>Préparation, déploiement et maintenance des postes de travail et équipements.</li>
+                                </ul>
+
+                                <p class="exp-sous-titre"><i class="bi bi-award"></i> Compétences acquises :</p>
+                                <ul class="liste-pilules">
+                                    <li class="pilule">GLPI</li>
+                                    <li class="pilule">Scripting</li>
+                                    <li class="pilule">Support utilisateur</li>
+                                    <li class="pilule">Gestion des priorités</li>
+                                    <li class="pilule">Communication</li>
+                                </ul>
+                            </div>
+                        </article>
+
+                        <!-- EXPÉRIENCE 2 : Manutention / Expériences hors IT (Fermée par défaut, se déplie au clic) -->
+                        <!-- Astuce : tu peux préciser ici l'entreprise ou les dates exactes de tes contrats de manutention -->
+                        <article class="sous-carte-indigo exp-carte" data-exp-type="autre" tabindex="0" role="button" aria-expanded="false">
+                            <div class="exp-point exp-point-secondaire"></div>
+
+                            <div class="exp-entete">
+                                <div>
+                                    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 4px;">
+                                        <h4>Agent de manutention / Logistique</h4>
+                                        <span class="badge badge-gris">Expériences saisonnières / Jobs étudiants</span>
+                                    </div>
+                                    <p style="margin: 4px 0 0 0; font-size: 0.82rem;">
+                                        Expériences de terrain — Cliquez pour découvrir les compétences transversales acquises
+                                    </p>
+                                </div>
+                                <span class="exp-chevron" aria-hidden="true"><i class="bi bi-chevron-down"></i></span>
+                            </div>
+
+                            <!-- Détails affichés/masqués au clic -->
+                            <div class="exp-details">
+                                <p class="exp-sous-titre"><i class="bi bi-list-check"></i> Missions réalisées :</p>
+                                <ul class="liste-missions">
+                                    <li>Réception, tri, manutention et préparation de commandes dans le respect des délais impartis.</li>
+                                    <li>Organisation de l'espace de travail et respect rigoureux des règles de sécurité.</li>
+                                    <li>Collaboration étroite avec les équipes sur le terrain lors des pics d'activité.</li>
+                                </ul>
+
+                                <p class="exp-sous-titre"><i class="bi bi-award"></i> Compétences transversales apportées au métier de développeuse :</p>
+                                <ul class="liste-pilules">
+                                    <li class="badge badge-gris">Rigueur &amp; organisation</li>
+                                    <li class="badge badge-gris">Esprit d'équipe</li>
+                                    <li class="badge badge-gris">Gestion du rythme</li>
+                                    <li class="badge badge-gris">Fiabilité &amp; ponctualité</li>
+                                </ul>
+                            </div>
+                        </article>
+
+                    </div>
+                </section>
+
+                <!-- Section Formations Académiques -->
+                <section class="panel">
+                    <div class="section-header">
+                        <h3><i class="bi bi-mortarboard" style="color: #3B82F6; margin-right: 8px;"></i>Formations</h3>
+                    </div>
+
+                    <div class="timeline-detaillee timeline-formations">
+                        <div class="sous-carte-indigo" style="position: relative;">
+                            <div class="exp-point exp-point-formation"></div>
+                            <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 6px;">
+                                <h4 style="margin: 0; font-size: 1rem;">BTS SIO — Option SLAM</h4>
+                                <span class="badge badge-cyan">2025 - 2027 (En cours)</span>
+                            </div>
+                            <p style="margin: 0 0 6px 0; font-size: 0.86rem; color: #93c5fd; font-weight: 500;">
+                                Lille Ynov Campus — En alternance
+                            </p>
+                            <p style="margin: 0; font-size: 0.83rem;">
+                                Solutions Logicielles et Applications Métiers : développement web fullstack (HTML/CSS/JS, Python/Flask, PHP/Symfony), conception de bases de données SQL, cybersécurité et gestion de projet.
+                            </p>
+                        </div>
+
+                        <div class="sous-carte-indigo" style="position: relative;">
+                            <div class="exp-point exp-point-formation"></div>
+                            <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 6px;">
+                                <h4 style="margin: 0; font-size: 1rem;">Baccalauréat Général</h4>
+                                <span class="badge badge-gris">2021 - 2024</span>
+                            </div>
+                            <p style="margin: 0 0 6px 0; font-size: 0.86rem; color: #93c5fd; font-weight: 500;">
+                                Campus Agro-environnemental d'Arras
+                            </p>
+                            <p style="margin: 0; font-size: 0.83rem;">
+                                Spécialités Biologie-Écologie, Physique-Chimie et option Mathématiques Complémentaires.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+            </section>
+
+            <!-- Colonne droite : Objectif Alternance 2027 & Atouts -->
+            <section class="colonne-droite">
+                <div class="encadre-indigo">
+                    <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 10px;">
+                        <span class="cercle-vert"><i class="bi bi-circle-fill"></i></span>
+                        <h3 style="margin: 0;">Prochaine étape</h3>
+                    </div>
+                    <p style="font-size: 0.85rem; margin-bottom: 16px;">
+                        Après mon BTS SIO SLAM, je souhaite poursuivre en <strong>alternance en développement Fullstack</strong> à partir de <strong>Septembre 2027</strong> sur la métropole lilloise et ses alentours.
+                    </p>
+                    <div style="display: flex; flex-direction: column; gap: 10px;">
+                        <a href="./contact.html" class="boutonPrincipal bouton-pleine-largeur">
+                            <span>Me proposer une opportunité</span>
+                            <i class="bi bi-arrow-right"></i>
+                        </a>
+                        <a href="./projets.html" class="boutonSecondaire bouton-pleine-largeur">
+                            <span>Voir mes réalisations</span>
+                            <i class="bi bi-journals"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="encadre-indigo">
+                    <h3>Ce que j'apporte</h3>
+                    <ul class="liste-atouts">
+                        <li><i class="bi bi-check2-circle"></i><span>2 ans d'expérience en entreprise IT</span></li>
+                        <li><i class="bi bi-check2-circle"></i><span>Double vision : support utilisateur &amp; code</span></li>
+                        <li><i class="bi bi-check2-circle"></i><span>Sens de l'effort acquis sur le terrain</span></li>
+                        <li><i class="bi bi-check2-circle"></i><span>Permis B et véhiculée</span></li>
+                    </ul>
+                </div>
+            </section>
+        </main>
+
+        <script src="./assets/js/script.js"></script>
+    </body>
+</html>
