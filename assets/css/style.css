@@ -503,6 +503,12 @@ main {
     max-width: 560px;
 }
 
+.accrochePanel {
+    text-align: justify;
+    max-width: none;
+    line-height: 1.65;
+}
+
 .hero-droite {
     width: 245px;
     flex-shrink: 0;
