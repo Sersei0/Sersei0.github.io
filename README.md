@@ -1,7 +1,7 @@
 # Portfolio — Vicky Derambure
 
 ![Live Demo](https://sersei0.github.io)
-[![Statut](https://img.shields.io/badge/Alternance_Bac%2B3-Disponible-7b2cbf?style=for-the-badge)](#contact)
+[![Statut](https://img.shields.io/badge/Alternance_Bac%2B3-Disponible-7b2cbf?style=for-the-badge)]
 
 Portfolio personnel présentant mon parcours, mes compétences techniques et mes projets réalisés dans le cadre de mon **BTS SIO (option SLAM)** et de mes initiatives personnelles.
 
