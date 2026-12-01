@@ -299,6 +299,29 @@ main {
     padding: 20px;
 }
 
+.encadre-indigo1 {
+    display: flex; 
+    flex-direction: column; 
+    justify-content: space-between;
+}
+.encadre-indigo1 h3 {
+    display: flex; 
+    align-items: center; 
+    gap: 8px;
+    color: #7b34f6;
+}
+
+.texte-explo1 {
+    font-size: 0.85rem; 
+    margin-bottom: 14px;
+}
+.texte-explo2 {
+    font-size: 0.76rem; 
+    margin-top: 18px; 
+    margin-bottom: 0; 
+    opacity: 0.75;
+}
+
 .sous-carte-indigo {
     background-color: rgba(11, 15, 25, 0.45);
     border: 1px solid var(--border-subtle);
@@ -850,12 +873,27 @@ main {
     overflow: hidden;
 }
 
+
 .barre-remplissage {
     height: 100%;
     border-radius: 10px;
     background: linear-gradient(to right, var(--accent-purple), var(--accent-cyan));
 }
+.barre-remplissage1 {
+    width: 95%; 
+}
 
+.barre-remplissage2 {
+    width: 65%; 
+}
+
+.barre-remplissage3 {
+    width: 75%; 
+}
+
+.barre-remplissage4 {
+    width: 80%; 
+}
 .grille-humaines-explo {
     display: grid;
     grid-template-columns: 2fr 1fr;
