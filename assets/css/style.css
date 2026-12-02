@@ -1233,6 +1233,46 @@ textarea.champ-input {
     word-break: break-all;
 }
 
+.carte-degradeContact {
+    padding: 24px;
+}
+
+.carte-degradeContact h3 {
+    margin-bottom: 18px;
+}
+
+.coordonnee-disponibilite {
+    display: flex; 
+    flex-direction: column; 
+    gap: 20px;
+}
+
+.encadre-indigoCoord{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.encadre-indigoCoord h3 {
+    margin: 0;
+}
+
+.encadre-indigoDispoDIV1 {
+    display: flex; 
+    align-items: center; 
+    gap: 8px; 
+    margin-bottom: 10px;
+}
+
+.encadre-indigoDispoDIV1 h3 {
+    margin: 0;
+}
+
+.encadre-indigoDispoDIV1 p {
+    font-size: 0.85rem; 
+    margin-bottom: 16px;
+}
+
 /*9. RESPONSIVE DESIGN (téléphones)*/
 
 /* Écrans moyens / petits PC portables (<= 1180px) */
