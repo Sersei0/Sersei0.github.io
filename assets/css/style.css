@@ -1253,6 +1253,9 @@ textarea.champ-input {
     gap: 16px;
 }
 
+.encadre-indigoDispo {
+    margin-top: 50px;
+}
 .encadre-indigoCoord h3 {
     margin: 0;
 }
