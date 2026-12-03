@@ -971,10 +971,24 @@ main {
     font-weight: 500;
 }
 
+.apercu-projet small {
+    font-size: 0.75rem; 
+    opacity: 0.7; 
+    margin-top: 4px;
+}
+
 .apercu-projet-grille {
     width: 100%;
     height: 130px;
     margin-bottom: 14px;
+}
+
+
+.badges-projet {
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 8px; 
+    margin-bottom: 6px;
 }
 
 .projet-contenu {
@@ -991,6 +1005,9 @@ main {
     margin: 0 0 14px 0;
 }
 
+.projet-contenu ul {
+    margin-bottom: 16px;
+}
 .carte-projet-complet {
     display: flex;
     flex-direction: column;
@@ -1001,6 +1018,31 @@ main {
 .cache {
     display: none !important;
 }
+
+
+.apercu-projetGrille2 {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    gap: 8px; 
+    margin-bottom: 8px;
+}
+
+.apercu-projetGrille2 h3 {
+    margin: 0; 
+    font-size: 1.08rem;
+}
+
+.descProjets {
+    font-size: 0.86rem; 
+    margin-bottom: 14px;
+}
+
+.projetsListePilules {
+    margin-bottom: 14px;
+}
+
+
 
 /*7. PAGE EXPÉRIENCES / MON PARCOURS*/
 

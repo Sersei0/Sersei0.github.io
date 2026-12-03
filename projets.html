@@ -3,11 +3,9 @@
     <head>
         <meta charset="utf-8">
         <title>Portfolio - Vicky Derambure | Projets</title>
-        <meta name="description" content="Découvrez les projets web, applicatifs et jeux vidéo réalisés par Vicky Derambure.">
+        <meta name="description" content="Découvrez mes projets personnels, scolaires et professionnels.">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="stylesheet" href="./assets/css/style.css">
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     </head>
@@ -26,10 +24,10 @@
             <h2>Vicky <br>Derambure</h2>
             <nav>
                 <ul class="menu">
-                    <li><a href="./accueil.html"><span><i class="bi bi-house"></i></span><span>Accueil</span></a></li>
-                    <li><a href="./about.html"><span><i class="bi bi-person"></i></span><span>À propos</span></a></li>
+                    <li><a href="./index.html"><span><i class="bi bi-house"></i></span><span>Accueil</span></a></li>
+                    <li><a href="./about.html" ><span><i class="bi bi-person"></i></span><span>À propos</span></a></li>
                     <li><a href="./competences.html"><span><i class="bi bi-terminal"></i></span><span>Compétences</span></a></li>
-                    <li><a href="./projets.html" class="active"><span><i class="bi bi-journals"></i></span><span>Projets</span></a></li>
+                    <li><a href="./projets.html"  class="active"><span><i class="bi bi-journals"></i></span><span>Projets</span></a></li>
                     <li><a href="./experiences.html"><span><i class="bi bi-briefcase"></i></span><span>Expériences</span></a></li>
                     <li><a href="./contact.html"><span><i class="bi bi-telephone"></i></span><span>Contact</span></a></li>
                 </ul>
@@ -45,6 +43,9 @@
 
             <section>
                 <div class="contacts">
+                    <!--le rel noopener empêche le reverse tabnapping (redirection de mon portfolio vers une fausse page (phishing)) 
+                    fait nativement maintenant par les navigateurs récents
+                    le laisser = bonne pratique pour les anciens navigateurs-->
                     <a href="https://www.linkedin.com/in/vicky-derambure-61621b263/" target="_blank" rel="noopener noreferrer" class="contact" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
                     <a href="mailto:vicky.derambure62@gmail.com" class="contact" aria-label="Envoyer un email"><i class="bi bi-envelope"></i></a>
                     <a href="./418/418.html" class="contact easter-link" title="Pause thé ?"><i class="bi bi-cup-hot"></i></a>
@@ -64,7 +65,7 @@
                     </div>
 
                     <div class="barre-filtres" role="group" aria-label="Filtrer les projets par catégorie">
-                        <button type="button" class="btn-filtre active" data-filter-project="all">Tous (3)</button>
+                        <button type="button" class="btn-filtre active" data-filter-project="all">Tous (5)</button>
                         <button type="button" class="btn-filtre" data-filter-project="web">Web / Fullstack</button>
                         <button type="button" class="btn-filtre" data-filter-project="jeu">Jeu Vidéo (UE5)</button>
                     </div>
@@ -72,26 +73,26 @@
 
                 <!-- Projet Phare (Mis en avant) -->
                 <article class="carte-degrade projet-phare" data-project-category="web">
-                    <!-- Astuce : tu peux remplacer cette div par une balise <img> vers ./assets/images/... -->
+                    <!-- Div remplacable par une image -->
                     <div class="apercu-projet">
                         <i class="bi bi-calendar2-check"></i>
                         <span>Application Web Fullstack</span>
-                        <small style="font-size: 0.75rem; opacity: 0.7; margin-top: 4px;">Gestion quotidienne &amp; agenda</small>
+                        <small>Gestion de vie &amp; du quotidien</small>
                     </div>
 
                     <div class="projet-contenu">
-                        <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 6px;">
+                        <div class="badges-projet">
                             <span class="badge badge-cyan"><i class="bi bi-star-fill"></i> Projet Phare</span>
                             <span class="badge badge-vert"><i class="bi bi-circle-fill"></i> En développement</span>
                         </div>
 
-                        <h3>Application de gestion de tâches et du quotidien</h3>
+                        <h3>Application de gestion de vie et du quotidien</h3>
                         <p>
                             Développement d'une application web complète permettant la gestion d'un calendrier interactif, de listes de tâches, d'événements et le suivi de son humeur au quotidien. Conception de la base de données relationnelle et création d'une interface moderne.
                         </p>
 
-                        <ul class="liste-pilules" style="margin-bottom: 16px;">
-                            <li class="pilule">HTML5 / CSS3</li>
+                        <ul class="liste-pilules">
+                            <li class="pilule">HTML / CSS</li>
                             <li class="pilule">JavaScript</li>
                             <li class="pilule">Python / Flask</li>
                             <li class="pilule">MySQL</li>
@@ -102,7 +103,7 @@
                                 <span>En discuter avec moi</span>
                                 <i class="bi bi-arrow-right"></i>
                             </a>
-                            <!-- Remplace le href par le lien vers ton dépôt GitLab si public -->
+                            
                             <a href="https://gitlab.com" target="_blank" rel="noopener noreferrer" class="boutonSecondaire bouton-petit">
                                 <i class="bi bi-git"></i>
                                 <span>Voir sur GitLab</span>
@@ -113,29 +114,29 @@
 
                 <!-- Grille des autres projets -->
                 <section class="grille-2">
-                    <!-- Projet 2 : Simulateur de loup -->
-                    <article class="carte-degrade carte-projet-complet" data-project-category="jeu">
+                    <!--Projet 2 : Site web association de musique-->
+                    <article class="carte-degrade carte-projet-complet" data-project-category="web">
                         <div>
                             <div class="apercu-projet apercu-projet-grille">
-                                <i class="bi bi-controller"></i>
-                                <span>Open World 3D — Unreal Engine 5</span>
+                                <i class="bi bi-window-sidebar"></i>
+                                <span>Site vitrine</span>
                             </div>
 
-                            <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px;">
-                                <h3 style="margin: 0; font-size: 1.08rem;">Simulateur de vie de loup</h3>
-                                <span class="badge badge-cyan">Projet Solo</span>
+                            <div class="apercu-projetGrille2">
+                                <h3>Site web pour un groupe de musique</h3>
+                                <span class="badge badge-cyan">En construction</span>
                             </div>
 
-                            <p style="font-size: 0.86rem; margin-bottom: 14px;">
-                                Conception et développement en autonomie d'un jeu simulant la vie d'un loup au sein de sa meute en monde ouvert. Intégration de mécaniques de relations sociales, de secrets, d'exploration et de survie, ainsi que la modélisation 3D sous Blender.
+                            <p class="descProjets">
+                                Création d'un site vitrine pour un groupe de musique afin de présenter leur univers, leur musique et leurs actualités. Le site est conçu pour être responsive et accessible sur tous les appareils.
                             </p>
                         </div>
 
                         <div>
-                            <ul class="liste-pilules" style="margin-bottom: 14px;">
-                                <li class="pilule">Unreal Engine 5</li>
-                                <li class="pilule">Blender</li>
-                                <li class="pilule">Game Design</li>
+                            <ul class="liste-pilules projetsListePilules">
+                                <li class="pilule">HTML</li>
+                                <li class="pilule">CSS Responsive</li>
+                                <li class="pilule">JavaScript</li>
                             </ul>
                         </div>
                     </article>
@@ -148,20 +149,20 @@
                                 <span>Interface Dashboard Responsive</span>
                             </div>
 
-                            <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px;">
-                                <h3 style="margin: 0; font-size: 1.08rem;">Portfolio Personnel (v2)</h3>
+                            <div class="apercu-projetGrille2">
+                                <h3>Portfolio Personnel</h3>
                                 <span class="badge badge-vert">En ligne</span>
                             </div>
 
-                            <p style="font-size: 0.86rem; margin-bottom: 14px;">
+                            <p class="descProjets">
                                 Création complète de mon portfolio sans framework CSS externe afin de consolider mes bases en intégration web responsive (Flexbox, CSS Grid, Media Queries) et en interactivité JavaScript (filtres dynamiques, accordéons, Easter Egg 418 bilingue).
                             </p>
                         </div>
 
                         <div>
-                            <ul class="liste-pilules" style="margin-bottom: 14px;">
-                                <li class="pilule">HTML5</li>
-                                <li class="pilule">CSS3 Responsive</li>
+                            <ul class="liste-pilules projetsListePilules">
+                                <li class="pilule">HTML</li>
+                                <li class="pilule">CSS Responsive</li>
                                 <li class="pilule">JavaScript</li>
                             </ul>
                             <a href="./418/418.html" class="boutonSecondaire bouton-petit">
@@ -170,11 +171,75 @@
                             </a>
                         </div>
                     </article>
-                </section>
 
+                    <!-- Projet 4 : Share -->
+                    <article class="carte-degrade carte-projet-complet" data-project-category="web">
+                        <div>
+                            <div class="apercu-projet apercu-projet-grille">
+                                <i class="bi bi-window-sidebar"></i>
+                                <span>Projet scolaire</span>
+                            </div>
+
+                            <div class="apercu-projetGrille2">
+                                <h3>Projet Share</h3>
+                                <div>
+                                    <span class="badge pilule">Projet Scolaire</span>
+                                    <span class="badge badge-cyan">Déploiement prochainement</span>
+                                </div>
+                            </div>
+
+                            <p class="descProjets">
+                                Le projet Share est un site web créé dans le cadre de mon cours de spécialité SLAM. Codé en Symfony, il permet aux utilisateurs de partager des fichiers et de collaborer sur des projets.
+                            </p>
+                        </div>
+
+                        <div>
+                            <ul class="liste-pilules projetLoupListePilules">
+                                <li class="pilule">Symfony</li>
+                                <li class="pilule">Twig</li>
+                                <li class="pilule">SQL</li>
+                                <li class="pilule">PHPmyAdmin</li>
+                                <li class="pilule">Bootswatch</li>
+                            </ul>
+                        </div>
+                        <a href="https://github.com/vicky-derambure/Share" target="_blank" rel="noopener noreferrer" class="boutonSecondaire bouton-petit">
+                            <i class="bi bi-git"></i>
+                            <span>Voir le code sur GitHub</span>
+                        </a>                   
+                    </article>
+
+                    <!-- Projet 5 : Simulateur de loup -->
+                    <article class="carte-degrade carte-projet-complet" data-project-category="jeu">
+                        <div>
+                            <div class="apercu-projet apercu-projet-grille">
+                                <i class="bi bi-controller"></i>
+                                <span>Open World 3D — Unreal Engine 5</span>
+                            </div>
+
+                            <div class="apercu-projetGrille2">
+                                <h3>Simulateur de vie de loup</h3>
+                                <div>
+                                    <span class="badge badge-cyan">Projet Solo</span>
+                                    <span class="badge badge-cyan">En création</span>
+                                </div>
+                            </div>
+
+                            <p class="descProjets">
+                                Conception et développement en autonomie d'un jeu simulant la vie d'un loup au sein de sa meute en monde ouvert. Intégration de mécaniques de relations sociales, de secrets, d'exploration et de survie, ainsi que la modélisation 3D sous Blender.
+                            </p>
+                        </div>
+
+                        <div>
+                            <ul class="liste-pilules projetLoupListePilules">
+                                <li class="pilule">Unreal Engine 5</li>
+                                <li class="pilule">Blender</li>
+                                <li class="pilule">Game Design</li>
+                            </ul>
+                        </div>
+                    </article>
+                </section>
             </section>
         </main>
-
         <script src="./assets/js/script.js"></script>
     </body>
 </html>
