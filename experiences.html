@@ -6,8 +6,6 @@
         <meta name="description" content="Expériences professionnelles et parcours de formation de Vicky Derambure.">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="stylesheet" href="./assets/css/style.css">
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     </head>
@@ -19,14 +17,14 @@
                 <i class="bi bi-list"></i>
             </button>
         </header>
-        <div class="sidebar-overlay" id="sidebarOverlay"></div>
+        <div class="sidebar-overlay" id="sidebarOverlay"></div> <!--utilisé par CSS et JS pour la sidebar sur téléphone et tablette-->
 
         <!-- SIDEBAR DE NAVIGATION -->
         <aside id="sidebar">
             <h2>Vicky <br>Derambure</h2>
             <nav>
                 <ul class="menu">
-                    <li><a href="./accueil.html"><span><i class="bi bi-house"></i></span><span>Accueil</span></a></li>
+                    <li><a href="./index.html"><span><i class="bi bi-house"></i></span><span>Accueil</span></a></li>
                     <li><a href="./about.html"><span><i class="bi bi-person"></i></span><span>À propos</span></a></li>
                     <li><a href="./competences.html"><span><i class="bi bi-terminal"></i></span><span>Compétences</span></a></li>
                     <li><a href="./projets.html"><span><i class="bi bi-journals"></i></span><span>Projets</span></a></li>
@@ -45,6 +43,9 @@
 
             <section>
                 <div class="contacts">
+                    <!--le rel noopener empêche le reverse tabnapping (redirection de mon portfolio vers une fausse page (phishing)) 
+                    fait nativement maintenant par les navigateurs récents
+                    le laisser = bonne pratique pour les anciens navigateurs-->
                     <a href="https://www.linkedin.com/in/vicky-derambure-61621b263/" target="_blank" rel="noopener noreferrer" class="contact" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
                     <a href="mailto:vicky.derambure62@gmail.com" class="contact" aria-label="Envoyer un email"><i class="bi bi-envelope"></i></a>
                     <a href="./418/418.html" class="contact easter-link" title="Pause thé ?"><i class="bi bi-cup-hot"></i></a>
@@ -74,7 +75,7 @@
                 <!-- Section Expériences Professionnelles -->
                 <section class="panel">
                     <div class="section-header">
-                        <h3><i class="bi bi-briefcase" style="color: #7b34f6; margin-right: 8px;"></i>Expériences Professionnelles</h3>
+                        <h3 class="section-title"><i class="bi bi-briefcase"></i>Expériences Professionnelles</h3>
                         <span class="indication-clic"><i class="bi bi-hand-index-thumb"></i> Cliquez sur une carte pour déplier</span>
                     </div>
 
@@ -86,7 +87,7 @@
 
                             <div class="exp-entete">
                                 <div>
-                                    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 4px;">
+                                    <div class="exp-enteteTitre">
                                         <h4>Apprentie Technicienne Informatique</h4>
                                         <span class="badge badge-vert">Août 2025 - Août 2027</span>
                                         <span class="badge badge-cyan">Alternance IT</span>
@@ -104,6 +105,8 @@
                                     <li>Gestion et suivi quotidien du ticketing via l'outil <strong>GLPI</strong>.</li>
                                     <li>Conception de scripts pour automatiser des tâches d'administration récurrentes.</li>
                                     <li>Préparation, déploiement et maintenance des postes de travail et équipements.</li>
+                                    <li>Inventaire et gestion des ressources informatiques.</li>
+                                    <li>Documentation des processus et des solutions techniques.</li>
                                 </ul>
 
                                 <p class="exp-sous-titre"><i class="bi bi-award"></i> Compétences acquises :</p>
@@ -113,23 +116,26 @@
                                     <li class="pilule">Support utilisateur</li>
                                     <li class="pilule">Gestion des priorités</li>
                                     <li class="pilule">Communication</li>
+                                    <li class="pilule">Esprit d'équipe</li>
+                                    <li class="pilule">Gestion d'inventaire</li>
+                                    <li class="pilule">Documentation</li>
                                 </ul>
                             </div>
                         </article>
 
                         <!-- EXPÉRIENCE 2 : Manutention / Expériences hors IT (Fermée par défaut, se déplie au clic) -->
-                        <!-- Astuce : tu peux préciser ici l'entreprise ou les dates exactes de tes contrats de manutention -->
                         <article class="sous-carte-indigo exp-carte" data-exp-type="autre" tabindex="0" role="button" aria-expanded="false">
                             <div class="exp-point exp-point-secondaire"></div>
 
                             <div class="exp-entete">
                                 <div>
-                                    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 4px;">
-                                        <h4>Agent de manutention / Logistique</h4>
-                                        <span class="badge badge-gris">Expériences saisonnières / Jobs étudiants</span>
+                                    <div class="exp-enteteTitre">
+                                        <h4>Agent de manutention en chargement de camions</h4>
+                                        <span class="badge badge-gris">Intérim</span>
+                                        <span class="badge badge-gris">12/2024 - 12/2024 (1 mois)</span>
                                     </div>
-                                    <p style="margin: 4px 0 0 0; font-size: 0.82rem;">
-                                        Expériences de terrain — Cliquez pour découvrir les compétences transversales acquises
+                                    <p class="exp-entreprise">
+                                        ViaPoste Douvrin
                                     </p>
                                 </div>
                                 <span class="exp-chevron" aria-hidden="true"><i class="bi bi-chevron-down"></i></span>
@@ -139,55 +145,129 @@
                             <div class="exp-details">
                                 <p class="exp-sous-titre"><i class="bi bi-list-check"></i> Missions réalisées :</p>
                                 <ul class="liste-missions">
-                                    <li>Réception, tri, manutention et préparation de commandes dans le respect des délais impartis.</li>
-                                    <li>Organisation de l'espace de travail et respect rigoureux des règles de sécurité.</li>
-                                    <li>Collaboration étroite avec les équipes sur le terrain lors des pics d'activité.</li>
+                                    <li>Rangement et organisation des colis dans les camions</li>
+                                    <li>Organisation de l'espace de travail</li>
+                                    <li>Respect des quotas de productivité (2000 colis/heure)</li>
+                                    <li>Travail de nuit</li>
                                 </ul>
 
-                                <p class="exp-sous-titre"><i class="bi bi-award"></i> Compétences transversales apportées au métier de développeuse :</p>
+                                <p class="exp-sous-titre"><i class="bi bi-award"></i> Compétences apportées au métier de développeuse :</p>
                                 <ul class="liste-pilules">
                                     <li class="badge badge-gris">Rigueur &amp; organisation</li>
                                     <li class="badge badge-gris">Esprit d'équipe</li>
-                                    <li class="badge badge-gris">Gestion du rythme</li>
-                                    <li class="badge badge-gris">Fiabilité &amp; ponctualité</li>
+                                    <li class="badge badge-gris">Gestion du rythme et respect des délais</li>
                                 </ul>
                             </div>
                         </article>
 
+                        <!-- EXPÉRIENCE 3 : stage auxiliaire vétérinaire / Expériences hors IT (Fermée par défaut, se déplie au clic) -->
+                        <article class="sous-carte-indigo exp-carte" data-exp-type="autre" tabindex="0" role="button" aria-expanded="false">
+                            <div class="exp-point exp-point-secondaire"></div>
+
+                            <div class="exp-entete">
+                                <div>
+                                    <div class="exp-enteteTitre">
+                                        <h4>Stage auxiliaire spécialisée vétérinaire</h4>
+                                        <span class="badge badge-gris">Stage</span>
+                                        <span class="badge badge-gris">11/2024 - 11/2025 (2 semaines)</span>
+                                    </div>
+                                    <p class="exp-entreprise">
+                                        Clinique vétérinaire du Jeu de Paume, Béthune
+                                    </p>
+                                </div>
+                                <span class="exp-chevron" aria-hidden="true"><i class="bi bi-chevron-down"></i></span>
+                            </div>
+
+                            <!-- Détails affichés/masqués au clic -->
+                            <div class="exp-details">
+                                <p class="exp-sous-titre"><i class="bi bi-list-check"></i> Missions réalisées :</p>
+                                <ul class="liste-missions">
+                                    <li>Accueil des animaux et des propriétaires</li>
+                                    <li>Vente et encaissement</li>
+                                    <li>Soins aux animaux</li>
+                                    <li>Entretien des locaux et des cages</li>
+                                </ul>
+
+                                <p class="exp-sous-titre"><i class="bi bi-award"></i> Compétences apportées au métier de développeuse :</p>
+                                <ul class="liste-pilules">
+                                    <li class="badge badge-gris">Rigueur</li>
+                                    <li class="badge badge-gris">Communication et relation client</li>
+                                    <li class="badge badge-gris">Organisation</li>
+                                </ul>
+                            </div>
+                        </article>
+
+                        <!-- EXPÉRIENCE 4 : Bénévolat refuge animalier / Expériences hors IT (Fermée par défaut, se déplie au clic) -->
+                        <article class="sous-carte-indigo exp-carte" data-exp-type="autre" tabindex="0" role="button" aria-expanded="false">
+                            <div class="exp-point exp-point-secondaire"></div>
+
+                            <div class="exp-entete">
+                                <div>
+                                    <div class="exp-enteteTitre">
+                                        <h4>Bénévolat en refuge animalier</h4>
+                                        <span class="badge badge-gris">Bénévolat</span>
+                                        <span class="badge badge-gris">01/2024 - 01/2025 (1 an)</span>
+                                    </div>
+                                    <p class="exp-entreprise">
+                                        Refuge-Fourrière de Béthune
+                                    </p>
+                                </div>
+                                <span class="exp-chevron" aria-hidden="true"><i class="bi bi-chevron-down"></i></span>
+                            </div>
+
+                            <!-- Détails affichés/masqués au clic -->
+                            <div class="exp-details">
+                                <p class="exp-sous-titre"><i class="bi bi-list-check"></i> Missions réalisées :</p>
+                                <ul class="liste-missions">
+                                    <li>Accueil et renseignement des visiteurs</li>
+                                    <li>Réeducation des animaux</li>
+                                    <li>Organisation d'activités pour les animaux et de rencontre avec le public</li>
+                                    <li>Soins aux animaux</li>
+                                    <li>Entretien des locaux et des cages</li>
+                                </ul>
+
+                                <p class="exp-sous-titre"><i class="bi bi-award"></i> Compétences transversales apportées au métier de développeuse :</p>
+                                <ul class="liste-pilules">
+                                    <li class="badge badge-gris">Rigueur lors de la réalisation des protocoles</li>
+                                    <li class="badge badge-gris">Communication et relation visiteurs</li>
+                                    <li class="badge badge-gris">Engagement et esprit d'équipe</li>
+                                </ul>
+                            </div>
+                        </article>
                     </div>
                 </section>
 
                 <!-- Section Formations Académiques -->
                 <section class="panel">
                     <div class="section-header">
-                        <h3><i class="bi bi-mortarboard" style="color: #3B82F6; margin-right: 8px;"></i>Formations</h3>
+                        <h3 class="formation-i"><i class="bi bi-mortarboard"></i>Formations</h3>
                     </div>
 
                     <div class="timeline-detaillee timeline-formations">
-                        <div class="sous-carte-indigo" style="position: relative;">
+                        <div class="sous-carte-indigo exp-carte" data-exp-type="it">
                             <div class="exp-point exp-point-formation"></div>
-                            <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 6px;">
-                                <h4 style="margin: 0; font-size: 1rem;">BTS SIO — Option SLAM</h4>
+                            <div class="timelineBTS">
+                                <h4>BTS SIO — Option SLAM</h4>
                                 <span class="badge badge-cyan">2025 - 2027 (En cours)</span>
                             </div>
-                            <p style="margin: 0 0 6px 0; font-size: 0.86rem; color: #93c5fd; font-weight: 500;">
+                            <p class="timelineBTSP">
                                 Lille Ynov Campus — En alternance
                             </p>
-                            <p style="margin: 0; font-size: 0.83rem;">
-                                Solutions Logicielles et Applications Métiers : développement web fullstack (HTML/CSS/JS, Python/Flask, PHP/Symfony), conception de bases de données SQL, cybersécurité et gestion de projet.
+                            <p class="timelineBTSP2">
+                                Solutions Logicielles et Applications Métiers : développement web fullstack (HTML/CSS/JS, Python/Flask, PHP/Symfony), conception de bases de données SQL, cybersécurité, Docker et gestion de projet.
                             </p>
                         </div>
 
-                        <div class="sous-carte-indigo" style="position: relative;">
+                        <div class="sous-carte-indigo exp-carte" data-exp-type="autre">
                             <div class="exp-point exp-point-formation"></div>
-                            <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 6px;">
-                                <h4 style="margin: 0; font-size: 1rem;">Baccalauréat Général</h4>
+                            <div class="timelineBTS">
+                                <h4>Baccalauréat Général</h4>
                                 <span class="badge badge-gris">2021 - 2024</span>
                             </div>
-                            <p style="margin: 0 0 6px 0; font-size: 0.86rem; color: #93c5fd; font-weight: 500;">
+                            <p class="timelineBTSP">
                                 Campus Agro-environnemental d'Arras
                             </p>
-                            <p style="margin: 0; font-size: 0.83rem;">
+                            <p class="timelineBTS2">
                                 Spécialités Biologie-Écologie, Physique-Chimie et option Mathématiques Complémentaires.
                             </p>
                         </div>
@@ -199,14 +279,14 @@
             <!-- Colonne droite : Objectif Alternance 2027 & Atouts -->
             <section class="colonne-droite">
                 <div class="encadre-indigo">
-                    <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 10px;">
+                    <div class="encadre">
                         <span class="cercle-vert"><i class="bi bi-circle-fill"></i></span>
-                        <h3 style="margin: 0;">Prochaine étape</h3>
+                        <h3>Prochaine étape</h3>
                     </div>
-                    <p style="font-size: 0.85rem; margin-bottom: 16px;">
+                    <p class="texte-objectif">
                         Après mon BTS SIO SLAM, je souhaite poursuivre en <strong>alternance en développement Fullstack</strong> à partir de <strong>Septembre 2027</strong> sur la métropole lilloise et ses alentours.
                     </p>
-                    <div style="display: flex; flex-direction: column; gap: 10px;">
+                    <div class="boutons-encadre">
                         <a href="./contact.html" class="boutonPrincipal bouton-pleine-largeur">
                             <span>Me proposer une opportunité</span>
                             <i class="bi bi-arrow-right"></i>
@@ -229,7 +309,6 @@
                 </div>
             </section>
         </main>
-
         <script src="./assets/js/script.js"></script>
     </body>
 </html>

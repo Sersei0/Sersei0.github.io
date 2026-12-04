@@ -1081,6 +1081,24 @@ main {
     top: 22px;
 }
 
+.section-header h3 {
+    color: #7b34f6; 
+    margin-right: 8px;
+}
+
+.exp-enteteTitre {
+    display: flex; 
+    flex-wrap: wrap; 
+    align-items: center; 
+    gap: 8px; 
+    margin-bottom: 4px;
+}
+
+.nom-entreprise {
+    margin: 4px 0 0 0; 
+    font-size: 0.82rem;
+}
+
 .exp-point-secondaire {
     background-color: #64748b;
 }
@@ -1182,6 +1200,66 @@ main {
     font-size: 1rem;
 }
 
+.formation-i i{
+    color: #3B82F6; 
+    margin-right: 8px;
+}
+
+.exp-carte {
+    position: relative;
+}
+
+.section-title {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+}
+.timelineBTS {
+    display: flex; 
+    flex-wrap: wrap; 
+    justify-content: space-between; 
+    align-items: center; 
+    gap: 8px; 
+    margin-bottom: 6px;
+}
+
+.timelineBTS h4 {
+    margin: 0; 
+    font-size: 1rem;
+}
+
+.timelineBTSP {
+    margin: 0 0 6px 0; 
+    font-size: 0.86rem; 
+    color: #93c5fd; 
+    font-weight: 500;
+}
+
+
+.texte-objectif {
+    font-size: 0.84rem; 
+    margin-bottom: 14px;
+}
+.encadre {
+    display: flex; 
+    align-items: center; 
+    gap: 8px; 
+    margin-bottom: 10px;
+}
+
+.boutons-encadre {
+    display: flex; 
+    flex-direction: column; 
+    gap: 10px;
+}
+
+.encadre h3 {
+    margin: 0;
+}
+.timelineBTS2 {
+    margin: 0; 
+    font-size: 0.83rem;
+}
 /*8. PAGE CONTACT & FORMULAIRE*/
 
 .grille-contact {
