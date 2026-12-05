@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="utf-8">
+        <title>Portfolio - Vicky Derambure | Projet Share</title>
+        <meta name="description" content="Fiche détaillée du projet Share, application web Symfony de partage de fichiers et collaboration.">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="../assets/css/style.css">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    </head>
+    <body>
+        <!-- Barre supérieure affichée sur téléphone et tablette -->
+        <header class="mobile-topbar">
+            <span class="mobile-brand">Vicky Derambure</span>
+            <button class="menu-burger" id="burgerBtn" aria-label="Ouvrir le menu de navigation" aria-expanded="false">
+                <i class="bi bi-list"></i>
+            </button>
+        </header>
+        <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+        <!-- SIDEBAR DE NAVIGATION -->
+        <aside id="sidebar">
+            <h2>Vicky <br>Derambure</h2>
+            <nav aria-label="Navigation principale">
+                <ul class="menu">
+                    <li><a href="../index.html"><span><i class="bi bi-house"></i></span><span>Accueil</span></a></li>
+                    <li><a href="../about.html"><span><i class="bi bi-person"></i></span><span>À propos</span></a></li>
+                    <li><a href="../competences.html"><span><i class="bi bi-terminal"></i></span><span>Compétences</span></a></li>
+                    <li><a href="../projets.html" class="active"><span><i class="bi bi-journals"></i></span><span>Projets</span></a></li>
+                    <li><a href="../experiences.html"><span><i class="bi bi-briefcase"></i></span><span>Expériences</span></a></li>
+                    <li><a href="../contact.html"><span><i class="bi bi-telephone"></i></span><span>Contact</span></a></li>
+                </ul>
+            </nav>
+
+            <section class="recherche">
+                <div class="status">
+                    <span><i class="bi bi-search"></i></span>
+                    <h4 class="alternance">DISPONIBLE POUR ALTERNANCE</h4>
+                </div>
+                <p class="date-alt">à partir de Septembre 2027</p>
+            </section>
+
+            <section>
+                <div class="contacts">
+                    <!--le rel noopener empêche le reverse tabnapping (redirection de mon portfolio vers une fausse page (phishing)) 
+                    fait nativement maintenant par les navigateurs récents
+                    le laisser = bonne pratique pour les anciens navigateurs-->
+                    <a href="https://www.linkedin.com/in/vicky-derambure-61621b263/" target="_blank" rel="noopener noreferrer" class="contact" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                    <a href="mailto:vicky.derambure62@gmail.com" class="contact" aria-label="Envoyer un email"><i class="bi bi-envelope"></i></a>
+                    <a href="../418/418.html" class="contact easter-link" title="Pause thé ?"><i class="bi bi-cup-hot"></i></a>
+                </div>
+            </section>
+        </aside>
+
+        <!-- CONTENU PRINCIPAL -->
+        <main>
+            <article class="fiche-projet">
+
+                <!-- Barre de retour & sommaire d'ancres -->
+                <div class="fiche-barre-haut">
+                    <a href="../projets.html" class="boutonSecondaire bouton-petit">
+                        <i class="bi bi-arrow-left"></i>
+                        <span>Retour à tous les projets</span>
+                    </a>
+                    <nav class="sommaire-projet" aria-label="Sections de la fiche projet">
+                        <a href="#contexte">Contexte</a>
+                        <a href="#apercu">Aperçus &amp; MVC</a>
+                        <a href="#stack">Stack &amp; Code</a>
+                        <a href="#defis">Défis</a>
+                        <a href="#preuves">Bilan</a>
+                    </nav>
+                </div>
+
+                <!-- 1. EN-TÊTE ET FICHE D'IDENTITÉ -->
+                <header class="carte-degrade fiche-hero">
+                    <div>
+                        <div class="badges-projet">
+                            <span class="badge pilule">Projet Scolaire SLAM</span>
+                            <span class="badge badge-cyan">Déploiement prochainement</span>
+                            <span class="badge badge-vert">PHP / Symfony</span>
+                        </div>
+                        <h1>Projet Share — <span class="texte-degrade">Partage &amp; collaboration</span></h1>
+                    </div>
+
+                    <p class="fiche-pitch">
+                        Plateforme web développée sous Symfony permettant à des utilisateurs authentifiés de déposer, partager et organiser des fichiers par projet. Il y a également une gestion des droits permettant aux administrateurs de créer de nouvelles catégories de fichiers, ...
+                    </p>
+
+                    <div class="groupe-boutons">
+                        <a href="https://github.com/vicky-derambure/Share" target="_blank" rel="noopener noreferrer" class="boutonPrincipal bouton-petit">
+                            <i class="bi bi-git"></i>
+                            <span>Voir le code sur GitHub</span>
+                        </a>
+                        <a href="#apercu" class="boutonSecondaire bouton-petit" data-open-visual="schema">
+                            <i class="bi bi-diagram-3"></i>
+                            <span>Voir l'architecture MVC</span>
+                        </a>
+                    </div>
+
+                    <dl class="fiche-metadonnees">
+                        <div>
+                            <dt>Date / Durée</dt>
+                            <dd>09/2026 – 11/2026 (3 mois)</dd>
+                        </div>
+                        <div>
+                            <dt>Cadre</dt>
+                            <dd>Formation BTS SIO SLAM (Ynov)</dd>
+                        </div>
+                        <div>
+                            <dt>Taille de l'équipe</dt>
+                            <dd>Solo</dd>
+                        </div>
+                        <div>
+                            <dt>Rôle clé</dt>
+                            <dd class="dd-accent">Dev Symfony &amp; Modélisation SQL</dd>
+                        </div>
+                    </dl>
+
+                    <div class="fiche-slam">
+                        <span class="fiche-slam-label">Compétences BTS SIO SLAM :</span>
+                        <span class="tag-slam">Architecture MVC Symfony</span>
+                        <span class="tag-slam">ORM Doctrine &amp; Migrations</span>
+                        <span class="tag-slam">Gestion de droits et d'utilisateurs</span>
+                        <span class="tag-slam">Templates Twig</span>
+                        <span class="tag-slam">CRUD</span>
+                        <span class="tag-slam">SQL / PHPMyAdmin</span>
+                        <span class="tag-slam">Bootswatch</span>
+                    </div>
+                </header>
+
+                <!-- 2. CONTEXTE, PROBLÉMATIQUE ET RÔLE -->
+                <section id="contexte" class="fiche-section">
+                    <div class="fiche-grille-2">
+                        <div class="bloc-colonne-simple">
+                            <h2><i class="bi bi-bullseye"></i> Problème à résoudre</h2>
+                            <p class="texte-section">
+                                Dans un cadre étudiant ou associatif, s'échanger des documents par messagerie ou email disperse les versions et complique le suivi. Share centralise les fichiers dans des espaces dédiés par projet avec gestion des utilisateurs. Le but était de découvrir et d'apprend Symfony à travers un projet concret.
+                            </p>
+                        </div>
+
+                        <div class="encadre-indigo">
+                            <h2><i class="bi bi-person-workspace"></i> Mon rôle précis</h2>
+                            <ul class="liste-role">
+                                <li><i class="bi bi-chevron-right"></i><span>Création des entités Doctrine et des relations SQL (Utilisateurs, Projets, Fichiers).</span></li>
+                                <li><i class="bi bi-chevron-right"></i><span>Développement des contrôleurs, formulaires Symfony et vues Twig.</span></li>
+                                <li><i class="bi bi-chevron-right"></i><span>Sécurisation de l'authentification et gestion des pages selon les rôles.</span></li>
+                                <li><i class="bi bi-chevron-right"></i><span>Vérification des données sous phpMyAdmin.</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 3. VISUELS COMMENTÉS ET DÉMONSTRATION -->
+                <section id="apercu" class="fiche-section">
+                    <div class="visionneuse-entete">
+                        <div>
+                            <h2><i class="bi bi-window-stack"></i> Visuels commentés &amp; démonstration</h2>
+                            <p class="visionneuse-sous-titre">Navigue entre les captures de l'application et le flux MVC Symfony.</p>
+                        </div>
+
+                        <div class="barre-filtres" role="tablist" aria-label="Aperçus et architecture Symfony">
+                            <button type="button" class="btn-filtre active" role="tab" aria-selected="true" data-visual-tab="visuel-1">Espace Projets</button>
+                            <button type="button" class="btn-filtre" role="tab" aria-selected="false" data-visual-tab="visuel-2">Authentification</button>
+                            <button type="button" class="btn-filtre" role="tab" aria-selected="false" data-visual-tab="visuel-3">Base SQL</button>
+                            <button type="button" class="btn-filtre" role="tab" aria-selected="false" data-visual-tab="schema">Architecture MVC</button>
+                        </div>
+                    </div>
+
+                    <div class="panel">
+                        <!-- Astuce : remplace chaque bloc .apercu-projet par <img src="../assets/images/..." alt="..."> dès que tu ajoutes tes captures -->
+                        <figure class="visuel-figure" data-visual-panel="visuel-1">
+                            <div class="apercu-projet apercu-projet-grand">
+                                <i class="bi bi-folder2-open"></i>
+                                <span>Liste des projets &amp; fichiers partagés</span>
+                                <span class="tag-visuel">Capture écran #1 — Emplacement prêt pour visuel</span>
+                            </div>
+                            <figcaption class="visuel-legende">
+                                Affichage des espaces collaboratifs avec les documents déposés et les boutons de téléchargement.
+                            </figcaption>
+                        </figure>
+
+                        <figure class="visuel-figure cache" data-visual-panel="visuel-2">
+                            <div class="apercu-projet apercu-projet-grand">
+                                <i class="bi bi-shield-lock"></i>
+                                <span>Connexion &amp; Contrôle d'accès</span>
+                                <span class="tag-visuel">Capture écran #2 — Emplacement prêt pour visuel</span>
+                            </div>
+                            <figcaption class="visuel-legende">
+                                Pages d'inscription et de connexion gérées via Symfony Security afin de protéger l'accès aux ressources.
+                            </figcaption>
+                        </figure>
+
+                        <figure class="visuel-figure cache" data-visual-panel="visuel-3">
+                            <div class="apercu-projet apercu-projet-grand">
+                                <i class="bi bi-database"></i>
+                                <span>Tables relationnelles sous phpMyAdmin</span>
+                                <span class="tag-visuel">Capture technique — Emplacement prêt pour visuel</span>
+                            </div>
+                            <figcaption class="visuel-legende">
+                                Structure relationnelle générée par les migrations Doctrine (liens entre utilisateurs, projets et fichiers).
+                            </figcaption>
+                        </figure>
+
+                        <div class="schema-conteneur cache" data-visual-panel="schema">
+                            <p class="schema-titre"><i class="bi bi-diagram-3"></i> Cycle d'une requête Symfony dans Share</p>
+                            <div class="schema-grille-4">
+                                <div class="schema-bloc schema-bloc-violet">
+                                    <p class="schema-bloc-titre">1. Controller</p>
+                                    <p>Routage HTTP + vérification Security</p>
+                                </div>
+                                <div class="schema-bloc schema-bloc-cyan">
+                                    <p class="schema-bloc-titre">2. Form &amp; Upload</p>
+                                    <p>Slugger + validation MIME / taille</p>
+                                </div>
+                                <div class="schema-bloc">
+                                    <p class="schema-bloc-titre">3. Doctrine ORM</p>
+                                    <p>Persistance des entités vers MySQL</p>
+                                </div>
+                                <div class="schema-bloc schema-bloc-vert">
+                                    <p class="schema-bloc-titre">4. Vue Twig</p>
+                                    <p>Rendu HTML + thème Bootswatch</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 4. STACK TECHNIQUE, ARCHITECTURE ET CHOIX -->
+                <section id="stack" class="fiche-section">
+                    <h2><i class="bi bi-cpu"></i> Stack technique, architecture et choix</h2>
+
+                    <div class="stack-lignes">
+                        <div class="stack-ligne">
+                            <span class="stack-domaine">Backend</span>
+                            <ul class="liste-pilules">
+                                <li class="pilule">PHP / Symfony</li>
+                                <li class="pilule">Doctrine ORM</li>
+                            </ul>
+                        </div>
+                        <div class="stack-ligne">
+                            <span class="stack-domaine">Frontend</span>
+                            <ul class="liste-pilules">
+                                <li class="pilule">Twig</li>
+                                <li class="pilule">Bootswatch</li>
+                            </ul>
+                        </div>
+                        <div class="stack-ligne">
+                            <span class="stack-domaine">Données &amp; Git</span>
+                            <ul class="liste-pilules">
+                                <li class="pilule">SQL / MySQL</li>
+                                <li class="pilule">phpMyAdmin</li>
+                                <li class="pilule">Git / GitHub</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="grille-choix">
+                        <div class="choix-item">
+                            <p class="choix-titre">Symfony plutôt que PHP procédural</p>
+                            <p>Architecture MVC rigoureuse, protection CSRF intégrée, système d'authentification natif et migrations Doctrine propres.</p>
+                        </div>
+                        <div class="choix-item">
+                            <p class="choix-titre">Bootswatch pour l'interface</p>
+                            <p>Gagner du temps sur les styles de base afin de concentrer l'effort sur la logique métier, la BDD et la sécurité des dépôts de fichiers.</p>
+                        </div>
+                    </div>
+
+                    <div class="panel accord-item">
+                        <button type="button" class="accord-bouton" aria-expanded="false">
+                            <span class="accord-titre-groupe">
+                                <span class="accord-titre"><i class="bi bi-code-slash"></i> Extrait de code commenté — Route </span>
+                                <span class="badge badge-cyan">Optionnel · Cliquer pour afficher</span>
+                            </span>
+                            <span class="exp-chevron" aria-hidden="true"><i class="bi bi-chevron-down"></i></span>
+                        </button>
+                        <div class="accord-contenu">
+                            <pre class="bloc-code"><code>// Nettoyage du nom d'origine et ajout d'un identifiant unique
+$nomOriginal = pathinfo($fichier-&gt;getClientOriginalName(), PATHINFO_FILENAME);
+$nomSecurise = $slugger-&gt;slug($nomOriginal);
+$nouveauNom = $nomSecurise . '-' . uniqid() . '.' . $fichier-&gt;guessExtension();
+
+$fichier-&gt;move($this-&gt;getParameter('dossier_uploads'), $nouveauNom);
+$document-&gt;setChemin($nouveauNom);</code></pre>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 5. FONCTIONNALITÉS PRINCIPALES ET DÉFIS RENCONTRÉS -->
+                <section id="defis" class="fiche-section">
+                    <div class="fiche-grille-2">
+                        <div class="bloc-colonne-simple">
+                            <h2><i class="bi bi-check2-square"></i> Fonctionnalités principales</h2>
+                            <ul class="liste-fonctionnalites">
+                                <li class="fonct-item">
+                                    <i class="bi bi-check-circle-fill icone-ok"></i>
+                                    <span>Comptes utilisateurs sécurisés (inscription, connexion, sessions).</span>
+                                </li>
+                                <li class="fonct-item">
+                                    <i class="bi bi-check-circle-fill icone-ok"></i>
+                                    <span>Dépôt de fichiers.</span>
+                                </li>
+                                <li class="fonct-item">
+                                    <i class="bi bi-check-circle-fill icone-ok"></i>
+                                    <span>Création de catégories pour organiser les fichiers.</span>
+                                </li>
+                                <li class="fonct-item">
+                                    <i class="bi bi-arrow-repeat icone-encours"></i>
+                                    <span>Déploiement public sur serveur distant (prévu prochainement).</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="bloc-colonne-simple">
+                            <h2><i class="bi bi-tools"></i> Obstacles &amp; solutions</h2>
+                            <div class="liste-defis">
+                                <div class="encadre-indigo accord-item open">
+                                    <button type="button" class="accord-bouton" aria-expanded="true">
+                                        <span class="accord-titre">Permettre seulement aux utilisateurs authentifiés de déposer des fichiers</span>
+                                        <span class="exp-chevron" aria-hidden="true"><i class="bi bi-chevron-down"></i></span>
+                                    </button>
+                                    <div class="accord-contenu">
+                                        <p class="texte-solution">
+                                            <strong>Solution :</strong> Mettre en place les conditions <code>{%if is_granted('IS_AUTHENTICATED_FULLY') %} ou {%if is_granted('ROLE_ADMIN')%}</code> dans le menu et pour empêcher l'accès par URL, mise en place de <code>#[Route('/admin-utilisateurs-liste' ...)</code> sur les routes sensibles nécessitant des droits administrateurs.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="encadre-indigo accord-item">
+                                    <button type="button" class="accord-bouton" aria-expanded="false">
+                                        <span class="accord-titre">Relier proprement utilisateurs, projets et fichiers en base</span>
+                                        <span class="exp-chevron" aria-hidden="true"><i class="bi bi-chevron-down"></i></span>
+                                    </button>
+                                    <div class="accord-contenu">
+                                        <p class="texte-solution">
+                                            <strong>Solution :</strong> Définition des relations <code>ManyToOne</code> / <code>OneToMany</code> dans les entités Doctrine validées par migrations SQL.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 6. RÉSULTATS ET RÉTROSPECTIVE -->
+                <section class="fiche-section">
+                    <h2><i class="bi bi-graph-up-arrow"></i> Résultats et rétrospective</h2>
+
+                    <div class="grille-resultats">
+                        <div class="resultat-item">
+                            <p class="resultat-valeur">MVC</p>
+                            <p class="resultat-label">architecture Symfony structurée</p>
+                        </div>
+                        <div class="resultat-item">
+                            <p class="resultat-valeur">Public</p>
+                            <p class="resultat-label">dépôt consultable sur GitHub</p>
+                        </div>
+                        <div class="resultat-item">
+                            <p class="resultat-valeur">7</p>
+                            <p class="resultat-label">technologies consolidées</p>
+                        </div>
+                    </div>
+
+                    <div class="fiche-grille-2">
+                        <div class="bloc-colonne-simple">
+                            <h3>État actuel &amp; impact</h3>
+                            <p class="texte-section">
+                                Projet clé de spécialité SLAM validant la conception et le développement d'une application back-end sécurisée avec Symfony et SQL.
+                            </p>
+                        </div>
+                        <div class="bloc-colonne-simple">
+                            <h3>Recul &amp; pistes d'amélioration</h3>
+                            <ul class="liste-atouts">
+                                <li><i class="bi bi-check2-circle"></i><span>Maîtriser le cycle complet Route → Contrôleur → Doctrine → Twig.</span></li>
+                                <li><i class="bi bi-check2-circle"></i><span>Intégrer les contrôles de sécurité dès l'écriture des formulaires.</span></li>
+                                <li><i class="bi bi-check2-circle"></i><span>Pistes v2 : déploiement Docker (PHP / Nginx / MySQL) et gestion fine des droits par projet.</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 7. PREUVES VÉRIFIABLES -->
+                <section id="preuves">
+                    <div class="carte-degrade fiche-preuves">
+                        <div class="preuves-contenu">
+                            <div class="preuves-entete">
+                                <h2>Preuves vérifiables</h2>
+                                <span class="badge badge-vert"><i class="bi bi-git"></i> Dépôt GitHub public</span>
+                            </div>
+                            <ul class="liste-preuves">
+                                <li><i class="bi bi-check-lg"></i><span>Code source public consultable sur GitHub (vicky-derambure/Share).</span></li>
+                                <li><i class="bi bi-check-lg"></i><span>Pensez à compléter le README.md du dépôt avec la procédure d'installation locale et des captures.</span></li>
+                                <li><i class="bi bi-check-lg"></i><span>Mise en ligne publique prévue prochainement.</span></li>
+                            </ul>
+                        </div>
+                        <div class="groupe-boutons">
+                            <a href="https://github.com/vicky-derambure/Share" target="_blank" rel="noopener noreferrer" class="boutonPrincipal bouton-petit">
+                                <i class="bi bi-git"></i>
+                                <span>Voir le dépôt GitHub</span>
+                            </a>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Navigation inter-projets -->
+                <nav class="nav-inter-projets" aria-label="Navigation entre les projets">
+                    <a href="./portfolio.html" class="boutonSecondaire bouton-petit">
+                        <i class="bi bi-arrow-left"></i>
+                        <span>Portfolio Personnel</span>
+                    </a>
+                    <a href="../projets.html" class="lien-tous-projets">Tous les projets</a>
+                    <a href="./simulateur-loup.html" class="boutonSecondaire bouton-petit">
+                        <span>Simulateur de vie de loup</span>
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
+                </nav>
+            </article>
+        </main>
+        <script src="../assets/js/script.js"></script>
+    </body>
+</html>

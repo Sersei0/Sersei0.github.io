@@ -72,7 +72,7 @@
                 </section>
 
                 <!-- Projet Phare (Mis en avant) -->
-                <article class="carte-degrade projet-phare" data-project-category="web">
+                <article class="carte-degrade projet-phare carte-cliquable" data-project-category="web">
                     <!-- Div remplacable par une image -->
                     <div class="apercu-projet">
                         <i class="bi bi-calendar2-check"></i>
@@ -86,25 +86,26 @@
                             <span class="badge badge-vert"><i class="bi bi-circle-fill"></i> En développement</span>
                         </div>
 
-                        <h3>Application de gestion de vie et du quotidien</h3>
+                        <h3><a href="./projets/gestion-quotidien.html" class="lien-carte-etendu">Application de gestion de vie et du quotidien</a></h3>
                         <p>
-                            Développement d'une application web complète permettant la gestion d'un calendrier interactif, de listes de tâches, d'événements et le suivi de son humeur au quotidien. Conception de la base de données relationnelle et création d'une interface moderne.
+                            Développement d'une application desktop (évolutive vers le web) permettant la gestion d'un calendrier interactif, de listes de tâches, d'événements, d'un budget et le suivi de son humeur au quotidien. Conception de la base de données relationnelle, d'une API REST et déploiement conteneurisé.
                         </p>
 
                         <ul class="liste-pilules">
-                            <li class="pilule">HTML / CSS</li>
-                            <li class="pilule">JavaScript</li>
-                            <li class="pilule">Python / Flask</li>
-                            <li class="pilule">MySQL</li>
+                            <li class="pilule">TypeScript</li>
+                            <li class="pilule">React / Electron</li>
+                            <li class="pilule">Node.js / NestJS</li>
+                            <li class="pilule">PostgreSQL</li>
+                            <li class="pilule">Docker</li>
                         </ul>
 
                         <div class="groupe-boutons">
-                            <a href="./contact.html" class="boutonPrincipal bouton-petit">
-                                <span>En discuter avec moi</span>
+                            <a href="./projets/gestion-quotidien.html" class="boutonPrincipal bouton-petit lien-secondaire-carte">
+                                <span>Voir la fiche détaillée</span>
                                 <i class="bi bi-arrow-right"></i>
                             </a>
                             
-                            <a href="https://gitlab.com" target="_blank" rel="noopener noreferrer" class="boutonSecondaire bouton-petit">
+                            <a href="https://gitlab.com" target="_blank" rel="noopener noreferrer" class="boutonSecondaire bouton-petit lien-secondaire-carte">
                                 <i class="bi bi-git"></i>
                                 <span>Voir sur GitLab</span>
                             </a>
@@ -115,7 +116,7 @@
                 <!-- Grille des autres projets -->
                 <section class="grille-2">
                     <!--Projet 2 : Site web association de musique-->
-                    <article class="carte-degrade carte-projet-complet" data-project-category="web">
+                    <article class="carte-degrade carte-projet-complet carte-cliquable" data-project-category="web">
                         <div>
                             <div class="apercu-projet apercu-projet-grille">
                                 <i class="bi bi-window-sidebar"></i>
@@ -123,7 +124,7 @@
                             </div>
 
                             <div class="apercu-projetGrille2">
-                                <h3>Site web pour un groupe de musique</h3>
+                                <h3><a href="./projets/site-musique.html" class="lien-carte-etendu">Site web pour un groupe de musique</a></h3>
                                 <span class="badge badge-cyan">En construction</span>
                             </div>
 
@@ -138,11 +139,14 @@
                                 <li class="pilule">CSS Responsive</li>
                                 <li class="pilule">JavaScript</li>
                             </ul>
+                            <div class="pied-carte-projet">
+                                <span class="indication-fiche">Voir la fiche détaillée <i class="bi bi-arrow-right"></i></span>
+                            </div>
                         </div>
                     </article>
 
                     <!-- Projet 3 : Portfolio -->
-                    <article class="carte-degrade carte-projet-complet" data-project-category="web">
+                    <article class="carte-degrade carte-projet-complet carte-cliquable" data-project-category="web">
                         <div>
                             <div class="apercu-projet apercu-projet-grille">
                                 <i class="bi bi-window-sidebar"></i>
@@ -150,7 +154,7 @@
                             </div>
 
                             <div class="apercu-projetGrille2">
-                                <h3>Portfolio Personnel</h3>
+                                <h3><a href="./projets/portfolio.html" class="lien-carte-etendu">Portfolio Personnel</a></h3>
                                 <span class="badge badge-vert">En ligne</span>
                             </div>
 
@@ -165,15 +169,18 @@
                                 <li class="pilule">CSS Responsive</li>
                                 <li class="pilule">JavaScript</li>
                             </ul>
-                            <a href="./418/418.html" class="boutonSecondaire bouton-petit">
-                                <i class="bi bi-cup-hot"></i>
-                                <span>Découvrir l'Easter Egg 418</span>
-                            </a>
+                            <div class="pied-carte-projet">
+                                <a href="./418/418.html" class="boutonSecondaire bouton-petit lien-secondaire-carte">
+                                    <i class="bi bi-cup-hot"></i>
+                                    <span>Découvrir l'Easter Egg 418</span>
+                                </a>
+                                <span class="indication-fiche">Voir la fiche détaillée <i class="bi bi-arrow-right"></i></span>
+                            </div>
                         </div>
                     </article>
 
                     <!-- Projet 4 : Share -->
-                    <article class="carte-degrade carte-projet-complet" data-project-category="web">
+                    <article class="carte-degrade carte-projet-complet carte-cliquable" data-project-category="web">
                         <div>
                             <div class="apercu-projet apercu-projet-grille">
                                 <i class="bi bi-window-sidebar"></i>
@@ -181,7 +188,7 @@
                             </div>
 
                             <div class="apercu-projetGrille2">
-                                <h3>Projet Share</h3>
+                                <h3><a href="./projets/share.html" class="lien-carte-etendu">Projet Share</a></h3>
                                 <div>
                                     <span class="badge pilule">Projet Scolaire</span>
                                     <span class="badge badge-cyan">Déploiement prochainement</span>
@@ -194,22 +201,25 @@
                         </div>
 
                         <div>
-                            <ul class="liste-pilules projetLoupListePilules">
+                            <ul class="liste-pilules projetsListePilules">
                                 <li class="pilule">Symfony</li>
                                 <li class="pilule">Twig</li>
                                 <li class="pilule">SQL</li>
                                 <li class="pilule">PHPmyAdmin</li>
                                 <li class="pilule">Bootswatch</li>
                             </ul>
+                            <div class="pied-carte-projet">
+                                <a href="https://github.com/vicky-derambure/Share" target="_blank" rel="noopener noreferrer" class="boutonSecondaire bouton-petit lien-secondaire-carte">
+                                    <i class="bi bi-git"></i>
+                                    <span>Voir le code sur GitHub</span>
+                                </a>
+                                <span class="indication-fiche">Voir la fiche détaillée <i class="bi bi-arrow-right"></i></span>
+                            </div>
                         </div>
-                        <a href="https://github.com/vicky-derambure/Share" target="_blank" rel="noopener noreferrer" class="boutonSecondaire bouton-petit">
-                            <i class="bi bi-git"></i>
-                            <span>Voir le code sur GitHub</span>
-                        </a>                   
                     </article>
 
                     <!-- Projet 5 : Simulateur de loup -->
-                    <article class="carte-degrade carte-projet-complet" data-project-category="jeu">
+                    <article class="carte-degrade carte-projet-complet carte-cliquable" data-project-category="jeu">
                         <div>
                             <div class="apercu-projet apercu-projet-grille">
                                 <i class="bi bi-controller"></i>
@@ -217,7 +227,7 @@
                             </div>
 
                             <div class="apercu-projetGrille2">
-                                <h3>Simulateur de vie de loup</h3>
+                                <h3><a href="./projets/simulateur-loup.html" class="lien-carte-etendu">Simulateur de vie de loup</a></h3>
                                 <div>
                                     <span class="badge badge-cyan">Projet Solo</span>
                                     <span class="badge badge-cyan">En création</span>
@@ -235,6 +245,9 @@
                                 <li class="pilule">Blender</li>
                                 <li class="pilule">Game Design</li>
                             </ul>
+                            <div class="pied-carte-projet">
+                                <span class="indication-fiche">Voir la fiche détaillée <i class="bi bi-arrow-right"></i></span>
+                            </div>
                         </div>
                     </article>
                 </section>

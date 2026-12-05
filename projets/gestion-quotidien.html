@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="utf-8">
+        <title>Portfolio - Vicky Derambure | Application de gestion du quotidien</title>
+        <meta name="description" content="Fiche détaillée du projet Application de gestion de vie et du quotidien (Electron, React, TypeScript, NestJS, PostgreSQL, Docker).">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="../assets/css/style.css">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    </head>
+    <body>
+        <!-- Barre supérieure affichée sur téléphone et tablette -->
+        <header class="mobile-topbar">
+            <span class="mobile-brand">Vicky Derambure</span>
+            <button class="menu-burger" id="burgerBtn" aria-label="Ouvrir le menu de navigation" aria-expanded="false">
+                <i class="bi bi-list"></i>
+            </button>
+        </header>
+        <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+        <!-- SIDEBAR DE NAVIGATION -->
+        <aside id="sidebar">
+            <h2>Vicky <br>Derambure</h2>
+            <nav aria-label="Navigation principale">
+                <ul class="menu">
+                    <li><a href="../index.html"><span><i class="bi bi-house"></i></span><span>Accueil</span></a></li>
+                    <li><a href="../about.html"><span><i class="bi bi-person"></i></span><span>À propos</span></a></li>
+                    <li><a href="../competences.html"><span><i class="bi bi-terminal"></i></span><span>Compétences</span></a></li>
+                    <li><a href="../projets.html" class="active"><span><i class="bi bi-journals"></i></span><span>Projets</span></a></li>
+                    <li><a href="../experiences.html"><span><i class="bi bi-briefcase"></i></span><span>Expériences</span></a></li>
+                    <li><a href="../contact.html"><span><i class="bi bi-telephone"></i></span><span>Contact</span></a></li>
+                </ul>
+            </nav>
+
+            <section class="recherche">
+                <div class="status">
+                    <span><i class="bi bi-search"></i></span>
+                    <h4 class="alternance">DISPONIBLE POUR ALTERNANCE</h4>
+                </div>
+                <p class="date-alt">à partir de Septembre 2027</p>
+            </section>
+
+            <section>
+                <div class="contacts">
+                    <!--le rel noopener empêche le reverse tabnapping (redirection de mon portfolio vers une fausse page (phishing)) 
+                    fait nativement maintenant par les navigateurs récents
+                    le laisser = bonne pratique pour les anciens navigateurs-->
+                    <a href="https://www.linkedin.com/in/vicky-derambure-61621b263/" target="_blank" rel="noopener noreferrer" class="contact" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                    <a href="mailto:vicky.derambure62@gmail.com" class="contact" aria-label="Envoyer un email"><i class="bi bi-envelope"></i></a>
+                    <a href="../418/418.html" class="contact easter-link" title="Pause thé ?"><i class="bi bi-cup-hot"></i></a>
+                </div>
+            </section>
+        </aside>
+
+        <!-- CONTENU PRINCIPAL -->
+        <main>
+            <article class="fiche-projet">
+
+                <!-- Barre de retour & sommaire d'ancres -->
+                <div class="fiche-barre-haut">
+                    <a href="../projets.html" class="boutonSecondaire bouton-petit">
+                        <i class="bi bi-arrow-left"></i>
+                        <span>Retour à tous les projets</span>
+                    </a>
+                    <nav class="sommaire-projet" aria-label="Sections de la fiche projet">
+                        <a href="#contexte">Contexte</a>
+                        <a href="#apercu">Aperçus &amp; Schéma</a>
+                        <a href="#stack">Stack &amp; Code</a>
+                        <a href="#defis">Défis</a>
+                        <a href="#preuves">Bilan</a>
+                    </nav>
+                </div>
+
+                <!-- 1. EN-TÊTE ET FICHE D'IDENTITÉ -->
+                <header class="carte-degrade fiche-hero">
+                    <div>
+                        <div class="badges-projet">
+                            <span class="badge badge-cyan"><i class="bi bi-star-fill"></i> Projet Phare</span>
+                            <span class="badge badge-vert"><i class="bi bi-circle-fill"></i> En développement</span>
+                            <span class="pilule">Desktop &amp; Web / Fullstack</span>
+                        </div>
+                        <h1>Application de gestion de vie &amp; <span class="texte-degrade">du quotidien</span></h1>
+                    </div>
+
+                    <p class="fiche-pitch">
+                        Centraliser calendrier, tâches, suivi budgétaire, événements et humeur quotidienne dans une application desktop Electron / React / TypeScript (API NestJS) connectée à PostgreSQL.
+                    </p>
+
+                    <div class="groupe-boutons">
+                        <a href="#apercu" class="boutonPrincipal bouton-petit" data-open-visual="visuel-1">
+                            <i class="bi bi-images"></i>
+                            <span>Explorer les visuels</span>
+                        </a>
+                        <a href="#preuves" class="boutonSecondaire bouton-petit">
+                            <i class="bi bi-lock"></i>
+                            <span>Statut du dépôt GitLab (privé)</span>
+                        </a>
+                    </div>
+
+                    <dl class="fiche-metadonnees">
+                        <div>
+                            <dt>Date / Durée</dt>
+                            <dd>2026 – En cours</dd>
+                        </div>
+                        <div>
+                            <dt>Cadre</dt>
+                            <dd>Projet personnel</dd>
+                        </div>
+                        <div>
+                            <dt>Taille de l'équipe</dt>
+                            <dd>Solo (1 personne)</dd>
+                        </div>
+                        <div>
+                            <dt>Rôle clé</dt>
+                            <dd class="dd-accent">Fullstack &amp; BDD Merise</dd>
+                        </div>
+                    </dl>
+
+                    <div class="fiche-slam">
+                        <span class="fiche-slam-label">Compétences BTS SIO SLAM :</span>
+                        <span class="tag-slam">Modélisation Merise (MCD/MLD)</span>
+                        <span class="tag-slam">API REST (NestJS / TypeScript)</span>
+                        <span class="tag-slam">ORM Prisma &amp; PostgreSQL</span>
+                        <span class="tag-slam">Application Desktop (Electron / React)</span>
+                        <span class="tag-slam">Conteneurisation Docker</span>
+                    </div>
+                </header>
+
+                <!-- 2. CONTEXTE, PROBLÉMATIQUE ET RÔLE -->
+                <section id="contexte" class="fiche-section">
+                    <div class="fiche-grille-2">
+                        <div class="bloc-colonne-simple">
+                            <h2><i class="bi bi-bullseye"></i> Problème à résoudre</h2>
+                            <p class="texte-section">
+                                Au quotidien, la gestion du planning, des tâches, du budget et du suivi personnel est souvent éclatée entre plusieurs applications payantes ou cloisonnées. L'objectif est de réunir ces besoins dans un outil unique, léger, sans abonnement, hébergeable soi-même et adapté à une utilisation réelle.
+                            </p>
+                        </div>
+
+                        <div class="encadre-indigo">
+                            <h2><i class="bi bi-person-workspace"></i> Mon rôle précis</h2>
+                            <ul class="liste-role">
+                                <li><i class="bi bi-chevron-right"></i><span>Recueil du besoin et maquettage des interfaces (tableau de bord, calendrier, humeur).</span></li>
+                                <li><i class="bi bi-chevron-right"></i><span>Modélisation complète de la base relationnelle PostgreSQL (MCD / MLD sous Merise).</span></li>
+                                <li><i class="bi bi-chevron-right"></i><span>Développement back-end en TypeScript / NestJS (API REST, authentification JWT et requêtes sécurisées via Prisma).</span></li>
+                                <li><i class="bi bi-chevron-right"></i><span>Intégration front-end responsive et interactions asynchrones en TypeScript / React (Electron).</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 3. VISUELS COMMENTÉS ET DÉMONSTRATION -->
+                <section id="apercu" class="fiche-section">
+                    <div class="visionneuse-entete">
+                        <div>
+                            <h2><i class="bi bi-window-stack"></i> Visuels commentés &amp; démonstration</h2>
+                            <p class="visionneuse-sous-titre">Navigue entre les captures légendées et le schéma de base de données.</p>
+                        </div>
+
+                        <div class="barre-filtres" role="tablist" aria-label="Aperçus et schéma du projet">
+                            <button type="button" class="btn-filtre active" role="tab" aria-selected="true" data-visual-tab="visuel-1">Tableau de bord</button>
+                            <button type="button" class="btn-filtre" role="tab" aria-selected="false" data-visual-tab="visuel-2">Module Budget</button>
+                            <button type="button" class="btn-filtre" role="tab" aria-selected="false" data-visual-tab="visuel-3">Suivi Humeur</button>
+                            <button type="button" class="btn-filtre" role="tab" aria-selected="false" data-visual-tab="schema">Schéma BDD (MLD)</button>
+                        </div>
+                    </div>
+
+                    <div class="panel">
+                        <!-- Astuce : remplace chaque bloc .apercu-projet par <img src="../assets/images/..." alt="..."> dès que tu ajoutes tes captures -->
+                        <figure class="visuel-figure" data-visual-panel="visuel-1">
+                            <div class="apercu-projet apercu-projet-grand">
+                                <i class="bi bi-calendar2-check"></i>
+                                <span>Vue Tableau de bord &amp; Calendrier</span>
+                                <span class="tag-visuel">Capture écran #1 — Emplacement prêt pour visuel</span>
+                            </div>
+                            <figcaption class="visuel-legende">
+                                Vue d'ensemble affichant les événements du jour, les tâches prioritaires à cocher directement et un accès rapide à la saisie d'humeur quotidienne.
+                            </figcaption>
+                        </figure>
+
+                        <figure class="visuel-figure cache" data-visual-panel="visuel-2">
+                            <div class="apercu-projet apercu-projet-grand">
+                                <i class="bi bi-wallet2"></i>
+                                <span>Module Suivi Budget &amp; Dépenses</span>
+                                <span class="tag-visuel">Capture écran #2 — Emplacement prêt pour visuel</span>
+                            </div>
+                            <figcaption class="visuel-legende">
+                                Enregistrement des entrées et dépenses par catégorie avec calcul automatique du solde mensuel disponible.
+                            </figcaption>
+                        </figure>
+
+                        <figure class="visuel-figure cache" data-visual-panel="visuel-3">
+                            <div class="apercu-projet apercu-projet-grand">
+                                <i class="bi bi-emoji-smile"></i>
+                                <span>Historique Humeur &amp; Habitudes</span>
+                                <span class="tag-visuel">GIF / Courte vidéo — Emplacement prêt pour démo</span>
+                            </div>
+                            <figcaption class="visuel-legende">
+                                Démonstration de l'enregistrement d'une note d'humeur en deux clics et du filtrage de l'historique par semaine ou par mois.
+                            </figcaption>
+                        </figure>
+
+                        <div class="schema-conteneur cache" data-visual-panel="schema">
+                            <p class="schema-titre"><i class="bi bi-diagram-3"></i> Modèle relationnel simplifié (MLD — PostgreSQL)</p>
+                            <div class="schema-mld">
+                                <div class="schema-bloc schema-bloc-violet">
+                                    <p class="schema-bloc-titre">FOYER</p>
+                                    <p>id_foyer (PK)<br>nom_foyer</p>
+                                </div>
+                                <div class="schema-fleche">1,N ──▶</div>
+                                <div class="schema-bloc schema-bloc-violet">
+                                    <p class="schema-bloc-titre">UTILISATEUR</p>
+                                    <p>id_user (PK)<br>nom, email<br>mot_de_passe_hash<br>#id_foyer</p>
+                                </div>
+                                <div class="schema-fleche">1,N ──▶</div>
+                                <div class="schema-grille-2">
+                                    <div class="schema-bloc schema-bloc-cyan">
+                                        <p class="schema-bloc-titre">TACHE</p>
+                                        <p>id_tache, titre, priorite, statut, visibilite, #id_user</p>
+                                    </div>
+                                    <div class="schema-bloc schema-bloc-cyan">
+                                        <p class="schema-bloc-titre">EVENEMENT</p>
+                                        <p>id_evt, titre, date_debut, lieu, visibilite, #id_user</p>
+                                    </div>
+                                    <div class="schema-bloc schema-bloc-cyan">
+                                        <p class="schema-bloc-titre">OPERATION_BUDGET</p>
+                                        <p>id_op, montant, type, categorie, visibilite, #id_user</p>
+                                    </div>
+                                    <div class="schema-bloc schema-bloc-cyan">
+                                        <p class="schema-bloc-titre">SUIVI_QUOTIDIEN</p>
+                                        <p>id_suivi, humeur, stress, sommeil, date, #id_user</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 4. STACK TECHNIQUE, ARCHITECTURE ET CHOIX -->
+                <section id="stack" class="fiche-section">
+                    <h2><i class="bi bi-cpu"></i> Stack technique, architecture et choix</h2>
+
+                    <div class="stack-lignes">
+                        <div class="stack-ligne">
+                            <span class="stack-domaine">Frontend &amp; Desktop</span>
+                            <ul class="liste-pilules">
+                                <li class="pilule">TypeScript</li>
+                                <li class="pilule">React</li>
+                                <li class="pilule">Vite</li>
+                                <li class="pilule">Tailwind CSS</li>
+                                <li class="pilule">Electron</li>
+                            </ul>
+                        </div>
+                        <div class="stack-ligne">
+                            <span class="stack-domaine">Backend &amp; BDD</span>
+                            <ul class="liste-pilules">
+                                <li class="pilule">Node.js</li>
+                                <li class="pilule">NestJS</li>
+                                <li class="pilule">Prisma ORM</li>
+                                <li class="pilule">PostgreSQL</li>
+                                <li class="pilule">SQL / Merise</li>
+                            </ul>
+                        </div>
+                        <div class="stack-ligne">
+                            <span class="stack-domaine">DevOps &amp; Outils</span>
+                            <ul class="liste-pilules">
+                                <li class="pilule">Docker / Docker Compose</li>
+                                <li class="pilule">Caddy</li>
+                                <li class="pilule">VMware / VirtualBox</li>
+                                <li class="pilule">GitLab</li>
+                                <li class="pilule">VS Code / Antigravity</li>
+                                <li class="pilule">Gemini Carbon et Neon</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="grille-choix">
+                        <div class="choix-item">
+                            <p class="choix-titre">Full TypeScript (Electron + React + NestJS)</p>
+                            <p>Un seul langage typé de bout en bout, permettant de réutiliser quasiment 100 % des composants React entre le client Desktop (.exe) et la future version Web.</p>
+                        </div>
+                        <div class="choix-item">
+                            <p class="choix-titre">PostgreSQL + Prisma plutôt que NoSQL</p>
+                            <p>Données fortement structurées (foyer, comptes, tâches, budget et droits de visibilité) nécessitant une intégrité référentielle stricte et des migrations typées.</p>
+                        </div>
+                        <div class="choix-item">
+                            <p class="choix-titre">API REST sous Docker plutôt qu'accès SQL direct</p>
+                            <p>Sécurise les identifiants de la base, centralise les règles d'accès (privé / foyer) et rend l'hébergement sur VM Linux reproductible via Docker Compose.</p>
+                        </div>
+                    </div>
+
+                    <div class="panel accord-item">
+                        <button type="button" class="accord-bouton" aria-expanded="false">
+                            <span class="accord-titre-groupe">
+                                <span class="accord-titre"><i class="bi bi-code-slash"></i> Extrait de code commenté — Contrôleur NestJS sécurisé (JWT) &amp; Prisma</span>
+                                <span class="badge badge-cyan">Optionnel · Cliquer pour afficher</span>
+                            </span>
+                            <span class="exp-chevron" aria-hidden="true"><i class="bi bi-chevron-down"></i></span>
+                        </button>
+                        <div class="accord-contenu">
+                            <pre class="bloc-code"><code>@Controller('taches')
+@UseGuards(JwtAuthGuard)
+export class TachesController {
+  constructor(private readonly prisma: PrismaService) {}
+
+  @Post()
+  async ajouterTache(@Body() dto: CreateTacheDto, @Req() req: AuthRequest) {
+    // Création sécurisée via Prisma (requêtes paramétrées) et liaison au compte connecté
+    return this.prisma.tache.create({
+      data: {
+        titre: dto.titre.trim(),
+        priorite: dto.priorite ?? 'NORMALE',
+        statut: 'A_FAIRE',
+        visibilite: dto.visibilite ?? 'HOUSEHOLD',
+        ownerId: req.user.id,
+      },
+    });
+  }
+}</code></pre>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 5. FONCTIONNALITÉS PRINCIPALES ET DÉFIS RENCONTRÉS -->
+                <section id="defis" class="fiche-section">
+                    <div class="fiche-grille-2">
+                        <div class="bloc-colonne-simple">
+                            <h2><i class="bi bi-check2-square"></i> Fonctionnalités principales</h2>
+                            <ul class="liste-fonctionnalites">
+                                <li class="fonct-item">
+                                    <i class="bi bi-check-circle-fill icone-ok"></i>
+                                    <span>Conception de l'architecture client-serveur (Docker) et modélisation Merise (privé / foyer).</span>
+                                </li>
+                                <li class="fonct-item">
+                                    <i class="bi bi-arrow-repeat icone-encours"></i>
+                                    <span>Authentification persistante par JWT (Access &amp; Refresh Token chiffré via Electron <code>safeStorage</code>).</span>
+                                </li>
+                                <li class="fonct-item">
+                                    <i class="bi bi-arrow-repeat icone-encours"></i>
+                                    <span>MVP : suivi quotidien (humeur, stress, sommeil en grille type GitHub) et liste de courses / to-do partagée.</span>
+                                </li>
+                                <li class="fonct-item">
+                                    <i class="bi bi-arrow-repeat icone-encours"></i>
+                                    <span>Phase 2 : budget manuel, planning de repas, prise de notes et déploiement de la version Web.</span>
+                                </li>
+                                <li class="fonct-item">
+                                    <i class="bi bi-arrow-repeat icone-encours"></i>
+                                    <span>Phase 3 : synchronisation Google Agenda (OAuth 2.0) et visibilité granulaire par élément.</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="bloc-colonne-simple">
+                            <h2><i class="bi bi-tools"></i> Obstacles &amp; solutions</h2>
+                            <div class="liste-defis">
+                                <div class="encadre-indigo accord-item open">
+                                    <button type="button" class="accord-bouton" aria-expanded="true">
+                                        <span class="accord-titre">Maintenir une session persistante sans compromettre la sécurité</span>
+                                        <span class="exp-chevron" aria-hidden="true"><i class="bi bi-chevron-down"></i></span>
+                                    </button>
+                                    <div class="accord-contenu">
+                                        <p class="texte-solution">
+                                            <strong>Solution :</strong> Mise en place d'un couple Access Token court et Refresh Token avec rotation côté NestJS, stocké chiffré via <code>safeStorage</code> (Windows DPAPI) dans Electron et via cookie <code>HttpOnly</code> sur la future version Web.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="encadre-indigo accord-item">
+                                    <button type="button" class="accord-bouton" aria-expanded="false">
+                                        <span class="accord-titre">Gérer la séparation entre données privées et données du foyer</span>
+                                        <span class="exp-chevron" aria-hidden="true"><i class="bi bi-chevron-down"></i></span>
+                                    </button>
+                                    <div class="accord-contenu">
+                                        <p class="texte-solution">
+                                            <strong>Solution :</strong> Rattachement des comptes à une table <code>FOYER</code>, ajout d'un champ <code>visibilite</code> (<code>PRIVATE</code> / <code>HOUSEHOLD</code>) sur les ressources et filtrage systématique côté API via des Guards NestJS.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 6. RÉSULTATS ET RÉTROSPECTIVE -->
+                <section class="fiche-section">
+                    <h2><i class="bi bi-graph-up-arrow"></i> Résultats et rétrospective</h2>
+
+                    <div class="grille-resultats">
+                        <div class="resultat-item">
+                            <p class="resultat-valeur">7 modules</p>
+                            <p class="resultat-label">découpés en 3 phases (MVP → Web → Avancé)</p>
+                        </div>
+                        <div class="resultat-item">
+                            <p class="resultat-valeur">API REST</p>
+                            <p class="resultat-label">architecture découplée &amp; conteneurisée</p>
+                        </div>
+                        <div class="resultat-item">
+                            <p class="resultat-valeur">Full TypeScript</p>
+                            <p class="resultat-label">interface React partagée Desktop &amp; Web</p>
+                        </div>
+                    </div>
+                    <div></div> <!--espacement entre les blocs -->
+
+                    <div class="fiche-grille-2">
+                        <div class="bloc-colonne-simple">
+                            <h3>État actuel &amp; impact</h3>
+                            <p class="texte-section">
+                                Architecture technique, modélisation Merise et découpage du MVP validés ; développement en cours sur la base Electron / React / NestJS conteneurisée sous Docker. Ce projet me sert de fil rouge pour mettre en pratique concrètement les notions étudiées en BTS SIO SLAM (Merise, architecture client-serveur, sécurité OWASP, déploiement).
+                            </p>
+                        </div>
+                        <div class="bloc-colonne-simple">
+                            <h3>Recul &amp; pistes d'amélioration</h3>
+                            <ul class="liste-atouts">
+                                <li><i class="bi bi-check2-circle"></i><span>Concevoir le MLD en amont (incluant foyer et visibilité) évite les refontes lourdes en cours de développement.</span></li>
+                                <li><i class="bi bi-check2-circle"></i><span>Découpler le client Desktop et la base PostgreSQL via une API NestJS prépare directement la version Web.</span></li>
+                                <li><i class="bi bi-check2-circle"></i><span>Pistes v2/v3 : synchronisation Google Agenda (OAuth 2.0), tests automatisés (Jest) et pipeline CI/CD (GitHub Actions).</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 7. PREUVES VÉRIFIABLES -->
+                <section id="preuves">
+                    <div class="carte-degrade fiche-preuves">
+                        <div class="preuves-contenu">
+                            <div class="preuves-entete">
+                                <h2>Preuves vérifiables</h2>
+                                <span class="badge badge-ambre"><i class="bi bi-lock-fill"></i> Dépôt privé — preuves compensatoires</span>
+                            </div>
+                            <p class="preuves-raison">
+                                Le dépôt GitLab reste privé pour le moment (projet personnel en structuration contenant des configurations locales).
+                            </p>
+                            <ul class="liste-preuves">
+                                <li><i class="bi bi-check-lg"></i><span>Schéma relationnel MLD et extrait de contrôleur NestJS / Prisma commenté consultables sur cette page.</span></li>
+                                <li><i class="bi bi-check-lg"></i><span>Captures d'écran et démonstration en direct possibles lors d'un entretien.</span></li>
+                            </ul>
+                        </div>
+                        <div class="groupe-boutons">
+                            <a href="../contact.html" class="boutonPrincipal bouton-petit">
+                                <span>Demander une démo</span>
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Navigation inter-projets -->
+                <nav class="nav-inter-projets" aria-label="Navigation entre les projets">
+                    <a href="./simulateur-loup.html" class="boutonSecondaire bouton-petit">
+                        <i class="bi bi-arrow-left"></i>
+                        <span>Simulateur de vie de loup</span>
+                    </a>
+                    <a href="../projets.html" class="lien-tous-projets">Tous les projets</a>
+                    <a href="./site-musique.html" class="boutonSecondaire bouton-petit">
+                        <span>Site groupe de musique</span>
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
+                </nav>
+
+            </article>
+        </main>
+        <script src="../assets/js/script.js"></script>
+    </body>
+</html>

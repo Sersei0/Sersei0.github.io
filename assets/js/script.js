@@ -182,4 +182,51 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 
+
+    /* 5. VISIONNEUSE D'APERÇUS & ACCORDÉONS (PAGES PROJETS INDIVIDUELLES) */
+
+    const boutonsOngletVisuel = document.querySelectorAll("[data-visual-tab]");
+    const panneauxVisuel = document.querySelectorAll("[data-visual-panel]");
+
+    function activerOngletVisuel(cible) {
+        if (boutonsOngletVisuel.length === 0 || panneauxVisuel.length === 0) return;
+
+        boutonsOngletVisuel.forEach((bouton) => {
+            const estActif = bouton.dataset.visualTab === cible;
+            bouton.classList.toggle("active", estActif);
+            bouton.setAttribute("aria-selected", String(estActif));
+        });
+
+        panneauxVisuel.forEach((panneau) => {
+            const doitAfficher = panneau.dataset.visualPanel === cible;
+            panneau.classList.toggle("cache", !doitAfficher);
+        });
+    }
+
+    boutonsOngletVisuel.forEach((bouton) => {
+        bouton.addEventListener("click", () => {
+            activerOngletVisuel(bouton.dataset.visualTab);
+        });
+    });
+
+    // Raccourcis depuis le Hero pour ouvrir directement un aperçu ou le schéma technique
+    const liensOuvertureVisuel = document.querySelectorAll("[data-open-visual]");
+    liensOuvertureVisuel.forEach((lien) => {
+        lien.addEventListener("click", () => {
+            activerOngletVisuel(lien.dataset.openVisual);
+        });
+    });
+
+    // Accordéons réutilisables (extrait de code & obstacles techniques)
+    const boutonsAccordeon = document.querySelectorAll(".accord-bouton");
+    boutonsAccordeon.forEach((bouton) => {
+        bouton.addEventListener("click", () => {
+            const item = bouton.closest(".accord-item");
+            if (!item) return;
+
+            const estOuvert = item.classList.toggle("open");
+            bouton.setAttribute("aria-expanded", String(estOuvert));
+        });
+    });
+
 });
