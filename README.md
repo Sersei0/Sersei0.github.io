@@ -46,7 +46,7 @@ Portfolio-alternance/
 │   ├── images/             # Captures des projets, icônes et visuels
 │   └── js/
 │       └── script.js       # Script principal
-├── accueil.html            # Page d'accueil
+├── index.html            # Page d'accueil
 ├── about.html              # Présentation et parcours
 ├── competences.html        # Compétences techniques
 ├── contact.html            # Page de contact

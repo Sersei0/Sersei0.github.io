@@ -674,6 +674,16 @@ main {
 
 /*4. PAGE À PROPOS*/
 
+.panelObjPro {
+    display: flex; 
+    flex-direction: column; 
+    justify-content: space-between;
+}
+
+.accrocheObjPro {
+    font-size: 0.88rem; 
+    margin-bottom: 18px;
+}
 .carte-chiffre {
     display: flex;
     align-items: center;
@@ -1081,10 +1091,6 @@ main {
     top: 22px;
 }
 
-.section-header h3 {
-    color: #7b34f6; 
-    margin-right: 8px;
-}
 
 .exp-enteteTitre {
     display: flex; 
@@ -1202,11 +1208,7 @@ main {
 
 .formation-i i{
     color: #3B82F6; 
-    margin-right: 8px;
-}
-
-.exp-carte {
-    position: relative;
+    margin-right: 15px;
 }
 
 .section-title {
@@ -1256,7 +1258,7 @@ main {
 .encadre h3 {
     margin: 0;
 }
-.timelineBTS2 {
+.timelineBTSP2 {
     margin: 0; 
     font-size: 0.83rem;
 }

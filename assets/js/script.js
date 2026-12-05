@@ -1,18 +1,8 @@
-/* ==========================================================================
-   SCRIPT PRINCIPAL DU PORTFOLIO - VICKY DERAMBURE (BTS SIO SLAM)
-   Gère :
-   1. Le menu burger responsive (ouverture / fermeture sur mobile)
-   2. Le filtrage dynamique des projets (page Projets)
-   3. L'accordéon cliquable et les filtres des expériences (page Expériences)
-   4. La validation et l'envoi du formulaire de contact (page Contact)
-   ========================================================================== */
-
 // On attend que tout le DOM (HTML) soit chargé avant d'exécuter le script
 document.addEventListener("DOMContentLoaded", () => {
 
-    /* ======================================================================
-       1. GESTION DU MENU RESPONSIVE (TÉLÉPHONE & TABLETTE)
-       ====================================================================== */
+    /*1. GESTION DU MENU RESPONSIVE (TÉLÉPHONE & TABLETTE)*/
+
     const burgerBtn = document.getElementById("burgerBtn");       // Bouton icône menu
     const sidebar = document.getElementById("sidebar");           // Barre latérale <aside>
     const overlay = document.getElementById("sidebarOverlay");    // Fond sombre derrière le menu
@@ -43,9 +33,8 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
 
-    /* ======================================================================
-       2. FILTRAGE DES PROJETS (PAGE PROJETS)
-       ====================================================================== */
+    /*2. FILTRAGE DES PROJETS (PAGE PROJETS)*/
+
     const boutonsFiltreProjet = document.querySelectorAll("[data-filter-project]");
     const cartesProjet = document.querySelectorAll("[data-project-category]");
 
@@ -75,9 +64,8 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
 
-    /* ======================================================================
-       3. CARTES CLIQUABLES & FILTRES (PAGE EXPÉRIENCES / PARCOURS)
-       ====================================================================== */
+    /*3. CARTES CLIQUABLES & FILTRES (PAGE EXPÉRIENCES / PARCOURS)*/
+
     const cartesExperience = document.querySelectorAll(".exp-carte");
 
     // Permet de cliquer sur une expérience pour déplier / replier ses missions
@@ -125,9 +113,8 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
 
-    /* ======================================================================
-       4. GESTION DU FORMULAIRE DE CONTACT (PAGE CONTACT)
-       ====================================================================== */
+    /*4. GESTION DU FORMULAIRE DE CONTACT (PAGE CONTACT)*/
+    
     const contactForm = document.getElementById("contactForm");
     const formFeedback = document.getElementById("formFeedback");
 
